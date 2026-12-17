@@ -110,6 +110,8 @@
     .panel-bg-mint { background-color: #ECFDF5 !important; color: #111827 !important; }
     .panel-bg-cream { background-color: #FFFDF7 !important; color: #111827 !important; }
     .panel-bg-rose { background-color: #FFF1F2 !important; color: #111827 !important; }
+    .ai-board-card { color: #111827 !important; }
+    ::selection { background-color: #FACC15 !important; color: #111827 !important; }
 
     button, a {
       -webkit-appearance: none;
@@ -375,8 +377,6 @@
       min-width: 0;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
-      -webkit-transition: flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), -webkit-transform 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
-      transition: flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
     }
     @media (min-width: 1024px) {
       .split-panel { flex: 1 1 0%; min-width: 0; }
@@ -470,7 +470,7 @@
       }
     }
 
-    /* ===== MOBILE & TABLET (< 1024px): AUTO-EXPAND ALL 9 PANELS ===== */
+    /* ===== MOBILE & TABLET (< 1024px): AUTO-EXPAND ALL SPLIT PANELS ===== */
     @media (max-width: 1023px) {
       .panel-open-body {
         display: block !important;
@@ -1122,7 +1122,7 @@
         </div>
       </section>
 
-      <!-- ==================== BLOCK 2: MARIGOLD ORANGE (GEN Z, CÁCH LÀM, DU LỊCH) ==================== -->
+      <!-- ==================== BLOCK 2: MARIGOLD ORANGE (GEN Z, CÁCH LÀM) ==================== -->
       <section class="riso-grain grad-marigold py-12 px-4 sm:px-8 border-b-[3px] border-ink">
         <div class="max-w-6xl mx-auto">
           <div id="split-panels-2" class="flex flex-col lg:flex-row gap-5 items-stretch">
@@ -2006,7 +2006,7 @@
             }
           });
           panelEl.addEventListener('transitionend', (e) => {
-            if (e.propertyName === 'flex-grow') {
+            if (e.propertyName === 'flex-grow' || e.propertyName === '-webkit-flex-grow') {
               scheduleIframeResize();
             }
           });
@@ -2095,6 +2095,13 @@
 
         window.addEventListener('load', measure, { passive: true });
         window.addEventListener('resize', measure, { passive: true });
+        window.addEventListener('pageshow', () => {
+          isPaused = false;
+          measure();
+        }, { passive: true });
+        window.addEventListener('orientationchange', () => {
+          setTimeout(measure, 150);
+        }, { passive: true });
         if (typeof ResizeObserver === 'function') {
           const marqueeRO = new ResizeObserver(measure);
           marqueeRO.observe(ribbon);
@@ -2246,6 +2253,10 @@
         }
         window.addEventListener('load', scheduleIframeResize, { passive: true });
         window.addEventListener('resize', scheduleIframeResize, { passive: true });
+        window.addEventListener('pageshow', scheduleIframeResize, { passive: true });
+        window.addEventListener('orientationchange', () => {
+          setTimeout(scheduleIframeResize, 200);
+        }, { passive: true });
         if (document.fonts && document.fonts.ready) {
           document.fonts.ready.then(scheduleIframeResize).catch(() => {});
         }
