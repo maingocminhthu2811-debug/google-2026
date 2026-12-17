@@ -13,7 +13,7 @@
   <!-- Google Fonts: Be Vietnam Pro & Space Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -56,7 +56,7 @@
 
   <style>
     /* ===== LIGHT MODE LOCK & CMS DARK MODE PROTECTION ===== */
-    :root, html, body {
+    :root, html, body, #page-root {
       color-scheme: light only !important;
       supported-color-schemes: light only;
     }
@@ -81,6 +81,13 @@
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
+    #page-root {
+      background-color: #FFFDF9 !important;
+      color: #111827 !important;
+    }
+    svg {
+      color-scheme: light only;
+    }
 
     /* Hard-lock core surface, border and text contrast against browser/CMS Dark Mode overrides */
     .bg-paper { background-color: #FFFDF9 !important; }
@@ -94,7 +101,6 @@
     .text-white { color: #FFFFFF !important; }
     .text-slate-800 { color: #1E293B !important; }
     .text-slate-700 { color: #334155 !important; }
-    .text-amber-950 { color: #451A03 !important; }
     .text-risoRed { color: #E11D48 !important; }
     .text-risoYellow { color: #FACC15 !important; }
     .text-rose-200 { color: #FECDD3 !important; }
@@ -104,13 +110,14 @@
     .panel-bg-mint { background-color: #ECFDF5 !important; color: #111827 !important; }
     .panel-bg-cream { background-color: #FFFDF7 !important; color: #111827 !important; }
     .panel-bg-rose { background-color: #FFF1F2 !important; color: #111827 !important; }
-    .panel-bg-sky { background-color: #EFF6FF !important; color: #111827 !important; }
-    .quote-bg-yellow { background-color: #FEF08A !important; color: #111827 !important; }
 
     button, a {
       -webkit-appearance: none;
       appearance: none;
-      color: inherit;
+      color: inherit !important;
+    }
+    button {
+      background-color: transparent;
     }
     a {
       overflow-wrap: anywhere;
@@ -216,6 +223,7 @@
     .riso-card {
       border: 2.5px solid #111827;
       box-shadow: 6px 6px 0px #111827;
+      -webkit-transition: -webkit-transform 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
       transition: transform 0.2s ease, box-shadow 0.2s ease, flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
     }
 
@@ -352,7 +360,6 @@
       transform-box: fill-box;
       -webkit-transition: -webkit-transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform;
     }
     @keyframes heroCursorBlink {
       0%, 49% { opacity: 1; }
@@ -368,6 +375,7 @@
       min-width: 0;
       touch-action: manipulation;
       -webkit-tap-highlight-color: transparent;
+      -webkit-transition: flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), -webkit-transform 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
       transition: flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
     }
     @media (min-width: 1024px) {
@@ -393,14 +401,18 @@
       width: 4rem;
       height: 4rem;
       flex-shrink: 0;
+      -webkit-transition: -webkit-transform 0.25s ease, transform 0.25s ease;
       transition: transform 0.25s ease;
     }
     .panel-svg-wrap svg {
       width: 100%;
       height: 100%;
       display: block;
+      transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-transition: -webkit-transform 0.2s ease, transform 0.2s ease;
+      transition: transform 0.2s ease;
     }
     .split-panel.is-open .panel-svg-wrap {
       width: 6rem;
@@ -413,6 +425,7 @@
       }
     }
     .split-panel.is-open .panel-svg-wrap svg {
+      -webkit-animation: iconBob 3.4s ease-in-out infinite;
       animation: iconBob 3.4s ease-in-out infinite;
     }
 
@@ -428,8 +441,10 @@
 
     .ai-board-svg {
       display: block;
+      transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-transition: -webkit-transform 0.22s ease, transform 0.22s ease;
       transition: transform 0.22s ease;
     }
 
@@ -443,7 +458,6 @@
       .split-panel:not(.is-open):hover .panel-svg-wrap svg {
         -webkit-transform: rotate(-4deg) scale(1.06);
         transform: rotate(-4deg) scale(1.06);
-        transition: transform 0.2s ease;
       }
       .split-panel.is-open:hover {
         -webkit-transform: none;
@@ -490,6 +504,7 @@
       .split-panel .panel-svg-wrap svg,
       .split-panel.is-open .panel-svg-wrap svg,
       .split-panel:not(.is-open):hover .panel-svg-wrap svg {
+        -webkit-animation: none !important;
         animation: none !important;
         -webkit-transform: none !important;
         transform: none !important;
@@ -1426,11 +1441,11 @@
         </div>
       </section>
 
-      <!-- ==================== BLOCK 3: CRIMSON RED (CONCERT, PHIM ẢNH, LỜI BÀI HÁT) ==================== -->
+      <!-- ==================== BLOCK 3: CRIMSON RED (CONCERT) ==================== -->
       <section class="riso-grain grad-crimson py-12 px-4 sm:px-8 border-b-[3px] border-ink">
         <div class="max-w-6xl mx-auto">
           <div id="split-panels-3" class="flex flex-col lg:flex-row gap-5 items-stretch">
-            <div data-group="3" data-panel-id="concert" role="button" tabindex="0" aria-expanded="true" class="split-panel bg-paper text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow is-open">
+            <div data-group="3" data-panel-id="concert" class="split-panel bg-paper text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow is-open">
               <div class="min-w-0">
                 <div class="panel-head">
                   <div class="min-w-0">
@@ -1514,31 +1529,6 @@
                       <div class="min-w-0 flex-1">
                         <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert BTS</span>
                       </div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- COLLAPSED STATE BODY -->
-                <div class="panel-closed-body">
-                  <div class="space-y-2">
-                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
-                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
-                      <span class="truncate min-w-0 flex-1">Concert Bigbang</span>
-                    </div>
-                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
-                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
-                      <span class="truncate min-w-0 flex-1">Concert Thanh Xuân</span>
-                    </div>
-                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
-                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
-                      <span class="truncate min-w-0 flex-1">Concert Anh Trai Vượt Ngàn Chông Gai</span>
-                    </div>
-                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
-                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
-                      <span class="truncate min-w-0 flex-1">Concert Tinh Hà Say Hi</span>
-                    </div>
-                    <div class="pt-2">
-                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#E11D48">Xem Top 10 ➔</span>
                     </div>
                   </div>
                 </div>
@@ -1819,7 +1809,7 @@
                   </div>
                   <svg class="ai-board-svg w-16 h-16 sm:w-24 sm:h-24 -mt-1 -mr-1 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="24" y="34" width="74" height="70" rx="14" transform="rotate(-4 24 34)" fill="#111827"></rect><g transform="rotate(-4 58 66)"><rect x="20" y="30" width="74" height="70" rx="14" fill="#047857" stroke="#111827" stroke-width="4.5"></rect><path d="M24 34L42 52M90 34L72 52M24 96L42 78M90 96L72 78" stroke="#064E3B" stroke-width="3.5" stroke-linecap="round"></path><path d="M30 48H42M72 48H84M30 82H42M72 82H84" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"></path><rect x="47" y="28" width="20" height="74" fill="#FACC15" stroke="#111827" stroke-width="3.5"></rect><line x1="57" y1="30" x2="57" y2="100" stroke="#B45309" stroke-width="2" stroke-dasharray="4 4"></line><rect x="18" y="55" width="78" height="20" fill="#FACC15" stroke="#111827" stroke-width="3.5"></rect><line x1="20" y1="65" x2="94" y2="65" stroke="#B45309" stroke-width="2" stroke-dasharray="4 4"></line><rect x="49" y="57" width="16" height="16" rx="4" fill="#FDE047" stroke="#111827" stroke-width="3.5"></rect><circle cx="57" cy="65" r="3" fill="#C2410C"></circle></g><path d="M72 22C66 16 68 10 74 12C78 14 78 20 72 22Z" fill="#10B981" stroke="#111827" stroke-width="3"></path><path d="M100 40C106 38 110 42 106 47C102 50 98 46 100 40Z" fill="#10B981" stroke="#111827" stroke-width="3"></path><circle cx="88" cy="20" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="97" cy="27" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="93" cy="37" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="82" cy="37" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="78" cy="27" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="88" cy="29" r="6" fill="#FACC15" stroke="#111827" stroke-width="2.5"></circle><circle cx="18" cy="28" r="4.5" fill="#FACC15" stroke="#111827" stroke-width="2.5"></circle><circle cx="104" cy="96" r="4.5" fill="#1D4ED8" stroke="#111827" stroke-width="2.5"></circle></svg>
                 </div>
-                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Chế độ AI góp phần kết nối và lưu giữ ký ức văn hóa qua các thế hệ.</p>
+                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Người dùng hỏi sâu với AI về “Truyền thống nấu bánh chưng ngày Tết”, “Truyền thống bày biện bàn ăn Tết Nguyên Đán”, “Phong tục cúng ông Công ông Táo”, “Phong tục xông đất đầu năm”...</p>
                 <div class="flex flex-wrap gap-2">
                   <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
                     <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">1</span>
@@ -1869,11 +1859,9 @@
       </section>
     </main>
 
-    <!-- ==================== FOOTER: QUOTE & SOURCE ==================== -->
+    <!-- ==================== FOOTER: SOURCE ==================== -->
     <footer class="riso-grain bg-paper py-12 px-4 sm:px-8">
       <div class="max-w-5xl mx-auto">
-        
-
         <div class="text-center text-sm text-slate-700 font-normal space-y-2 max-w-3xl mx-auto leading-relaxed">
           <p><strong class="font-bold text-ink">Nguồn:</strong> Báo cáo <em>Year in Search 2026 </em> tại Việt Nam của Google.</p>
         </div>
@@ -1886,7 +1874,7 @@
     (function () {
       'use strict';
 
-      // ---------- STATE FOR 3 EXPANDING SPLIT PANEL GROUPS (9 CATEGORIES) ----------
+      // ---------- STATE FOR EXPANDING SPLIT PANEL GROUPS ----------
       const PANEL_STATE = {
         1: { containerId: 'split-panels-1', openId: 'chung' },
         2: { containerId: 'split-panels-2', openId: 'genz' },
@@ -1920,16 +1908,28 @@
       // ==================== EXPANDING SPLIT PANELS (DESKTOP INTERACTIVE / MOBILE-TABLET ALL OPEN) ====================
       function syncPanelResponsiveState() {
         const isDesktop = desktopMQ.matches;
-        document.querySelectorAll('.split-panel').forEach((panelEl) => {
-          if (isDesktop) {
-            panelEl.setAttribute('role', 'button');
-            panelEl.setAttribute('tabindex', '0');
-            panelEl.setAttribute('aria-expanded', panelEl.classList.contains('is-open') ? 'true' : 'false');
-          } else {
-            panelEl.removeAttribute('role');
-            panelEl.removeAttribute('tabindex');
-            panelEl.setAttribute('aria-expanded', 'true');
-          }
+        Object.keys(PANEL_STATE).forEach((groupKey) => {
+          const wrap = document.getElementById(PANEL_STATE[groupKey].containerId);
+          if (!wrap) return;
+          const panels = wrap.querySelectorAll('.split-panel');
+          const isInteractiveGroup = panels.length > 1;
+
+          panels.forEach((panelEl) => {
+            if (!isInteractiveGroup) {
+              panelEl.classList.add('is-open');
+              panelEl.removeAttribute('role');
+              panelEl.removeAttribute('tabindex');
+              panelEl.removeAttribute('aria-expanded');
+            } else if (isDesktop) {
+              panelEl.setAttribute('role', 'button');
+              panelEl.setAttribute('tabindex', '0');
+              panelEl.setAttribute('aria-expanded', panelEl.classList.contains('is-open') ? 'true' : 'false');
+            } else {
+              panelEl.removeAttribute('role');
+              panelEl.removeAttribute('tabindex');
+              panelEl.setAttribute('aria-expanded', 'true');
+            }
+          });
         });
         notifyIframeResize();
         scheduleIframeResize();
@@ -1944,6 +1944,7 @@
         const wrap = document.getElementById(group.containerId);
         if (!wrap) return;
         const panels = wrap.querySelectorAll('.split-panel');
+        if (panels.length <= 1) return;
 
         panels.forEach((el) => {
           const isTarget = el.dataset.panelId === panelId;
@@ -1961,8 +1962,10 @@
         if (!group) return;
         const wrap = document.getElementById(group.containerId);
         if (!wrap) return;
+        const panels = wrap.querySelectorAll('.split-panel');
+        if (panels.length <= 1) return;
 
-        wrap.querySelectorAll('.split-panel').forEach((panelEl) => {
+        panels.forEach((panelEl) => {
           const panelId = panelEl.dataset.panelId;
           if (!panelId) return;
 
@@ -2067,6 +2070,10 @@
 
         window.addEventListener('load', measure, { passive: true });
         window.addEventListener('resize', measure, { passive: true });
+        if (typeof ResizeObserver === 'function') {
+          const marqueeRO = new ResizeObserver(measure);
+          marqueeRO.observe(ribbon);
+        }
         if (document.fonts && document.fonts.ready) {
           document.fonts.ready.then(measure).catch(() => {});
         }
@@ -2218,6 +2225,7 @@
           document.fonts.ready.then(scheduleIframeResize).catch(() => {});
         }
         scheduleIframeResize();
+        setTimeout(notifyIframeResize, 400);
       }
 
       // ==================== BOOTSTRAP ====================
