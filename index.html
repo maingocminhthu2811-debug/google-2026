@@ -1,0 +1,2311 @@
+<!DOCTYPE html>
+<html lang="vi" style="color-scheme: light only;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <title>MỘT NĂM TÌM KIẾM GOOGLE 2026 — XU HƯỚNG NỔI BẬT #VNYearinSearch</title>
+  <meta name="description" content="Google công bố danh sách Year in Search 2026 (Một năm Tìm kiếm) với 9 chủ đề nổi bật, đồng thời lần đầu tiên giới thiệu danh sách những truy vấn được thực hiện nhiều nhất trong Chế độ AI của Google Tìm kiếm (AI Mode) với 5 chủ đề nổi bật.">
+  <meta property="og:title" content="Một năm Tìm kiếm Google 2026 — #VNYearinSearch">
+  <meta property="og:description" content="9 chủ đề truyền thống và 5 chủ đề Chế độ AI mới phản ánh nhịp đập tìm kiếm của người Việt trong năm 2026.">
+
+  <!-- Google Fonts: Be Vietnam Pro & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', '"Be Vietnam Pro"', 'sans-serif'],
+          },
+          colors: {
+            ink: '#111827',
+            paper: '#FFFDF9',
+            risoBlue: '#1D4ED8',
+            risoRed: '#E11D48',
+            risoYellow: '#FACC15',
+            risoOrange: '#C2410C',
+            risoGreen: '#047857',
+            risoAmber: '#B45309',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- iframe-resizer for CMS embeds -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.9/iframeResizer.contentWindow.min.js"></script>
+
+  <style>
+    /* ===== LIGHT MODE LOCK & CMS DARK MODE PROTECTION ===== */
+    :root, html, body {
+      color-scheme: light only !important;
+      supported-color-schemes: light only;
+    }
+    html {
+      height: auto;
+      min-height: 0;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+    html, body {
+      background-color: #FFFDF9 !important;
+      color: #111827 !important;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      overflow-x: hidden;
+      overflow-x: clip;
+      overflow-y: visible;
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Hard-lock core surface and text contrast against browser/CMS Dark Mode overrides */
+    .bg-paper { background-color: #FFFDF9 !important; }
+    .bg-white { background-color: #FFFFFF !important; }
+    .bg-ink { background-color: #111827 !important; }
+    .bg-risoBlue { background-color: #1D4ED8 !important; }
+    .bg-risoRed { background-color: #E11D48 !important; }
+    .bg-risoYellow { background-color: #FACC15 !important; }
+    .bg-risoGreen { background-color: #047857 !important; }
+    .text-ink { color: #111827 !important; }
+    .text-white { color: #FFFFFF !important; }
+    .text-slate-800 { color: #1E293B !important; }
+    .text-slate-700 { color: #334155 !important; }
+    .text-amber-950 { color: #451A03 !important; }
+    .text-risoRed { color: #E11D48 !important; }
+    .text-risoYellow { color: #FACC15 !important; }
+    .panel-bg-amber { background-color: #FEF3C7 !important; color: #111827 !important; }
+    .panel-bg-mint { background-color: #ECFDF5 !important; color: #111827 !important; }
+    .panel-bg-cream { background-color: #FFFDF7 !important; color: #111827 !important; }
+    .panel-bg-rose { background-color: #FFF1F2 !important; color: #111827 !important; }
+    .panel-bg-sky { background-color: #EFF6FF !important; color: #111827 !important; }
+    .quote-bg-yellow { background-color: #FEF08A !important; color: #111827 !important; }
+
+    button, a {
+      -webkit-appearance: none;
+      appearance: none;
+      color: inherit;
+    }
+    button {
+      background-color: transparent;
+    }
+    a {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    /* ===== ANTI-OVERFLOW FOR GRID / FLEX & LONG UNBROKEN STRINGS ===== */
+    .grid > *,
+    .flex > :not(.shrink-0):not(svg),
+    .split-panel,
+    .keyword-card,
+    .ai-board-card,
+    .ai-query-chip {
+      min-width: 0;
+    }
+    .keyword-card span,
+    .ai-query-chip span,
+    .split-panel p,
+    .split-panel h3,
+    .ai-board-card p,
+    .ai-board-card h3,
+    header p,
+    header h1,
+    footer p {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .panel-closed-body .truncate {
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+
+    /* Prevent rotated badges/shadows from ever inducing horizontal scrollbars */
+    header, section, footer {
+      overflow-x: hidden;
+      overflow-x: clip;
+    }
+
+    /* ===== FINE GRAIN / RISOGRAPH NOISE TEXTURE (No grid/dots) ===== */
+    .riso-grain {
+      position: relative;
+      isolation: isolate;
+    }
+    .riso-grain::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.11;
+      mix-blend-mode: soft-light;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 180px 180px;
+    }
+    .riso-grain > * { position: relative; z-index: 3; }
+
+    /* ===== BRIGHT GOOGLE POP + RISOGRAPH GRADIENTS ===== */
+    .grad-hero {
+      background-color: #FFFFFF !important;
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(96, 165, 250, 0.36) 0%, transparent 45%),
+        radial-gradient(circle at 88% 15%, rgba(251, 113, 133, 0.34) 0%, transparent 45%),
+        radial-gradient(circle at 80% 82%, rgba(253, 224, 71, 0.45) 0%, transparent 48%),
+        radial-gradient(circle at 18% 85%, rgba(52, 211, 153, 0.32) 0%, transparent 45%);
+    }
+    .grad-cobalt {
+      background-color: #3B82F6 !important;
+      background-image:
+        radial-gradient(circle at 12% 12%, #60A5FA 0%, transparent 50%),
+        radial-gradient(circle at 85% 18%, #38BDF8 0%, transparent 45%),
+        radial-gradient(circle at 20% 85%, #93C5FD 0%, transparent 48%),
+        radial-gradient(circle at 88% 88%, #2563EB 0%, transparent 52%);
+    }
+    .grad-marigold {
+      background-color: #FBBF24 !important;
+      background-image:
+        radial-gradient(circle at 15% 15%, #FEF08A 0%, transparent 52%),
+        radial-gradient(circle at 85% 20%, #FB923C 0%, transparent 46%),
+        radial-gradient(circle at 88% 85%, #F97316 0%, transparent 50%),
+        radial-gradient(circle at 20% 85%, #FDE047 0%, transparent 48%);
+    }
+    .grad-crimson {
+      background-color: #F43F5E !important;
+      background-image:
+        radial-gradient(circle at 12% 18%, #FDA4AF 0%, transparent 48%),
+        radial-gradient(circle at 84% 16%, #FDBA74 0%, transparent 45%),
+        radial-gradient(circle at 22% 85%, #FB7185 0%, transparent 50%),
+        radial-gradient(circle at 88% 88%, #E11D48 0%, transparent 52%);
+    }
+    .grad-emerald {
+      background-color: #10B981 !important;
+      background-image:
+        radial-gradient(circle at 12% 15%, #6EE7B7 0%, transparent 48%),
+        radial-gradient(circle at 88% 18%, #38BDF8 0%, transparent 46%),
+        radial-gradient(circle at 20% 85%, #A3E635 0%, transparent 44%),
+        radial-gradient(circle at 84% 88%, #059669 0%, transparent 52%);
+    }
+
+    /* ===== RISOGRAPH BORDERS & OFFSET SHADOWS ===== */
+    .riso-card {
+      border: 2.5px solid #111827;
+      box-shadow: 6px 6px 0px #111827;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .riso-shadow-sm {
+      border: 2px solid #111827;
+      box-shadow: 4px 4px 0px #111827;
+    }
+
+    /* ===== MARQUEE RIBBON (Safari/iOS RAF Seamless Loop + Mouse-only Pause) ===== */
+    .marquee-ribbon {
+      overflow-x: hidden;
+      overflow-x: clip;
+      overflow-y: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: pan-y;
+    }
+    .marquee-track {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      width: max-content;
+      white-space: nowrap;
+      will-change: transform;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+    .marquee-track > span {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    /* ===== HERO CENTERPIECE ANIMATIONS (Safari SVG fill-box aligned) ===== */
+    @keyframes heroOrbitSpin {
+      from { -webkit-transform: rotate(0deg); transform: rotate(0deg); }
+      to { -webkit-transform: rotate(360deg); transform: rotate(360deg); }
+    }
+    @keyframes heroLoupeFloat {
+      0%, 100% { -webkit-transform: translate3d(0px, 0px, 0px) rotate(-1.5deg); transform: translate3d(0px, 0px, 0px) rotate(-1.5deg); }
+      50% { -webkit-transform: translate3d(0px, -8px, 0px) rotate(1.5deg); transform: translate3d(0px, -8px, 0px) rotate(1.5deg); }
+    }
+    @keyframes heroSatBob {
+      0%, 100% { -webkit-transform: translate3d(0px, 0px, 0px); transform: translate3d(0px, 0px, 0px); }
+      50% { -webkit-transform: translate3d(0px, -6px, 0px); transform: translate3d(0px, -6px, 0px); }
+    }
+    @keyframes heroAiPulse {
+      0%, 100% { -webkit-transform: scale(1); transform: scale(1); opacity: 0.92; }
+      50% { -webkit-transform: scale(1.12); transform: scale(1.12); opacity: 1; }
+    }
+    @keyframes heroLensSweep {
+      0%, 55% { -webkit-transform: translate3d(-160px, 0px, 0px); transform: translate3d(-160px, 0px, 0px); opacity: 0; }
+      70% { opacity: 0.55; }
+      90%, 100% { -webkit-transform: translate3d(180px, 0px, 0px); transform: translate3d(180px, 0px, 0px); opacity: 0; }
+    }
+    @keyframes iconBob {
+      0%, 100% { -webkit-transform: translate3d(0px, 0px, 0px) rotate(-2deg); transform: translate3d(0px, 0px, 0px) rotate(-2deg); }
+      50% { -webkit-transform: translate3d(0px, -5px, 0px) rotate(2deg); transform: translate3d(0px, -5px, 0px) rotate(2deg); }
+    }
+    .hero-orbit-ring {
+      transform-box: fill-box;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      animation: heroOrbitSpin 28s linear infinite;
+    }
+    .hero-loupe-float {
+      transform-box: fill-box;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      animation: heroLoupeFloat 4.2s ease-in-out infinite;
+    }
+    .hero-sat {
+      transform-box: fill-box;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      animation: heroSatBob 3.8s ease-in-out infinite;
+    }
+    .hero-sat-1 { animation-delay: 0s; }
+    .hero-sat-2 { animation-delay: -0.9s; }
+    .hero-sat-3 { animation-delay: -1.8s; }
+    .hero-sat-4 { animation-delay: -2.6s; }
+    .hero-sat-5 { animation-delay: -3.2s; }
+    .hero-ai-pulse {
+      transform-box: fill-box;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      animation: heroAiPulse 2.6s ease-in-out infinite;
+    }
+    .hero-lens-glare {
+      transform-box: fill-box;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      animation: heroLensSweep 4.5s ease-in-out infinite;
+    }
+    .hero-parallax-layer {
+      transform-box: fill-box;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    /* ===== EXPANDING SPLIT PANELS (SECTIONS 1, 2, 3) ===== */
+    .split-panel {
+      min-width: 0;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      transition: flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
+    }
+    @media (min-width: 1024px) {
+      .split-panel { flex: 1 1 0%; min-width: 0; }
+      .split-panel.is-open { flex: 2.65 1 0%; }
+    }
+
+    /* Panel Header & SVG Layout Toggle via CSS (No innerHTML reset) */
+    .panel-head {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .split-panel.is-open .panel-head {
+      flex-direction: row;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .panel-svg-wrap {
+      width: 4rem;
+      height: 4rem;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+    .panel-svg-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+    }
+    .split-panel.is-open .panel-svg-wrap {
+      width: 6rem;
+      height: 6rem;
+    }
+    @media (min-width: 640px) {
+      .split-panel.is-open .panel-svg-wrap {
+        width: 7.5rem;
+        height: 7.5rem;
+      }
+    }
+    .split-panel.is-open .panel-svg-wrap svg {
+      animation: iconBob 3.4s ease-in-out infinite;
+    }
+
+    /* Open / Closed body visibility */
+    .panel-open-body { display: none; }
+    .split-panel.is-open .panel-open-body { display: block; }
+    .panel-closed-body { display: block; }
+    .split-panel.is-open .panel-closed-body { display: none; }
+
+    /* Lift only on collapsed panels & only on fine hover pointers (avoid touch sticky-hover) */
+    .split-panel:not(.is-open) { cursor: pointer; opacity: 0.96; }
+    .split-panel.is-open { cursor: default; opacity: 1; }
+
+    .ai-board-svg {
+      display: block;
+      -webkit-transform-origin: center;
+      transform-origin: center;
+      transition: transform 0.22s ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .split-panel:not(.is-open):hover {
+        opacity: 1;
+        -webkit-transform: translate3d(-2px, -2px, 0);
+        transform: translate3d(-2px, -2px, 0);
+        box-shadow: 8px 8px 0px #111827;
+      }
+      .split-panel:not(.is-open):hover .panel-svg-wrap svg {
+        -webkit-transform: rotate(-4deg) scale(1.06);
+        transform: rotate(-4deg) scale(1.06);
+        transition: transform 0.2s ease;
+      }
+      .split-panel.is-open:hover {
+        -webkit-transform: none;
+        transform: none;
+        box-shadow: 6px 6px 0px #111827;
+      }
+      .ai-board-card:hover .ai-board-svg {
+        -webkit-transform: rotate(-4deg) scale(1.06);
+        transform: rotate(-4deg) scale(1.06);
+      }
+    }
+
+    /* ===== MOBILE & TABLET (< 1024px): AUTO-EXPAND ALL 9 PANELS ===== */
+    @media (max-width: 1023px) {
+      .panel-open-body {
+        display: block !important;
+      }
+      .panel-closed-body {
+        display: none !important;
+      }
+      .panel-head,
+      .split-panel.is-open .panel-head {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+      .panel-svg-wrap,
+      .split-panel.is-open .panel-svg-wrap {
+        width: 4.5rem;
+        height: 4.5rem;
+      }
+      .split-panel,
+      .split-panel:not(.is-open),
+      .split-panel.is-open,
+      .split-panel:not(.is-open):hover,
+      .split-panel.is-open:hover {
+        cursor: default !important;
+        opacity: 1 !important;
+        -webkit-transform: none !important;
+        transform: none !important;
+        box-shadow: 6px 6px 0px #111827 !important;
+      }
+      .split-panel .panel-svg-wrap svg,
+      .split-panel.is-open .panel-svg-wrap svg,
+      .split-panel:not(.is-open):hover .panel-svg-wrap svg {
+        animation: none !important;
+        -webkit-transform: none !important;
+        transform: none !important;
+      }
+    }
+    @media (min-width: 640px) and (max-width: 1023px) {
+      .panel-svg-wrap,
+      .split-panel.is-open .panel-svg-wrap {
+        width: 6rem;
+        height: 6rem;
+      }
+    }
+
+    /* Reading Progress Bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 5px;
+      width: 0%;
+      background: linear-gradient(90deg, #4285F4, #EA4335, #FBBC05, #34A853);
+      z-index: 9999;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink selection:bg-risoYellow selection:text-ink">
+
+  <div id="progress-bar" aria-hidden="true" style="width: 0%;"></div>
+
+  <div id="page-root" data-iframe-height>
+    <!-- ==================== HERO POSTER ==================== -->
+    <header class="riso-grain grad-hero border-b-[3px] border-ink pt-10 pb-10 px-4 sm:px-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Top Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-7">
+          <div class="inline-flex items-center gap-2.5 bg-paper px-4 py-2 rounded-full riso-shadow-sm max-w-full">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"></path>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"></path>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"></path>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"></path>
+            </svg>
+            <span class="text-sm font-black tracking-wide uppercase text-ink">#VNYearinSearch • 2026</span>
+          </div>
+        </div>
+
+        <!-- Hero Grid (strictly aligned with max-w-6xl left edge) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 min-w-0">
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-ink leading-[1.08] mb-5">
+              MỘT NĂM TÌM KIẾM<br>
+              <span class="inline-block bg-risoBlue text-white px-3 py-1 mt-1 -rotate-1 riso-shadow-sm">GOOGLE</span>
+              <span class="inline-block bg-risoYellow text-ink px-3 py-1 mt-1 rotate-1 riso-shadow-sm">2026</span>
+            </h1>
+            <p class="text-lg sm:text-xl font-extrabold text-risoRed uppercase tracking-wide mb-3">
+              XU HƯỚNG NỔI BẬT&nbsp;</p>
+            <p class="text-base sm:text-lg font-normal text-slate-800 max-w-xl leading-relaxed mb-3">
+              Google công bố danh sách Year in Search 2026 (Một năm Tìm kiếm) với 9 chủ đề nổi bật, đồng thời lần đầu tiên giới thiệu danh sách những truy vấn được thực hiện nhiều nhất trong Chế độ AI của Google Tìm kiếm (AI Mode) với 5 chủ đề nổi bật.
+            </p>
+          </div>
+
+          <!-- Hero Centerpiece SVG (Google Pop + Bright Risograph) -->
+          <div class="lg:col-span-5 flex justify-center min-w-0">
+            <div id="hero-centerpiece" class="relative w-full max-w-[300px] sm:max-w-[350px] aspect-square">
+              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 360" class="w-full h-full overflow-visible block" fill="none" aria-hidden="true">
+                <defs>
+                  <!-- Bright Sun Disc Gradient -->
+                  <radialGradient id="hero-sun-grad" cx="40%" cy="35%" r="70%">
+                    <stop offset="0%" stop-color="#FEF08A"/>
+                    <stop offset="55%" stop-color="#FDE047"/>
+                    <stop offset="100%" stop-color="#FACC15"/>
+                  </radialGradient>
+
+                  <!-- Clear Lens Gradient -->
+                  <linearGradient id="hero-lens-grad" x1="100" y1="100" x2="230" y2="230" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="60%" stop-color="#F0F9FF"/>
+                    <stop offset="100%" stop-color="#E0F2FE"/>
+                  </linearGradient>
+
+                  <!-- Google 4-Color Growth Wave Gradient -->
+                  <linearGradient id="hero-wave-grad" x1="108" y1="196" x2="226" y2="122" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#3B82F6"/>
+                    <stop offset="35%" stop-color="#F43F5E"/>
+                    <stop offset="70%" stop-color="#FACC15"/>
+                    <stop offset="100%" stop-color="#10B981"/>
+                  </linearGradient>
+
+                  <!-- Wave Area Soft Fill -->
+                  <linearGradient id="hero-wave-fill" x1="166" y1="120" x2="166" y2="230" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+                    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+                  </linearGradient>
+
+                  <!-- AI Sparkle Gradient -->
+                  <linearGradient id="hero-ai-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#3B82F6"/>
+                    <stop offset="50%" stop-color="#FACC15"/>
+                    <stop offset="100%" stop-color="#10B981"/>
+                  </linearGradient>
+
+                  <!-- Outer Curved Text Path (r=128) -->
+                  <path id="hero-orbit-path" d="M 180,180 m -128,0 a 128,128 0 1,1 256,0 a 128,128 0 1,1 -256,0"/>
+
+                  <!-- Lens Clip Path -->
+                  <clipPath id="hero-lens-clip">
+                    <circle cx="166" cy="166" r="64"/>
+                  </clipPath>
+                </defs>
+
+                <!-- 1. OUTER ROTATING CURVED TEXT RING (Transparent bounding circle locks exact (180,180) fill-box center on Safari) -->
+                <g class="hero-orbit-ring">
+                  <circle cx="180" cy="180" r="144" fill="transparent" pointer-events="none"/>
+                  <text fill="#1D4ED8" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="11.2" letter-spacing="2.4">
+                    <textPath href="#hero-orbit-path" xlink:href="#hero-orbit-path" startOffset="0%">
+                      • YEAR IN SEARCH 2026 • VIET NAM • #VNYEARINSEARCH • 2026 •
+                    </textPath>
+                  </text>
+                </g>
+
+                <!-- 2. BRIGHT MULTI-LAYERED SUN DISC (No muddy blue overlay) -->
+                <circle cx="187" cy="187" r="106" fill="#93C5FD"/>
+                <circle cx="180" cy="180" r="106" fill="url(#hero-sun-grad)" stroke="#1E293B" stroke-width="3.5"/>
+                <circle cx="180" cy="180" r="93" stroke="#FEF9C3" stroke-width="3" stroke-dasharray="10 8"/>
+
+                <!-- 3. FLOATING MAGNIFYING GLASS ("WINDOW INTO 2026") -->
+                <g id="hero-loupe-parallax" class="hero-parallax-layer">
+                  <g class="hero-loupe-float">
+                    <!-- Handle Offset Shadow -->
+                    <rect x="213" y="207" width="80" height="26" rx="13" transform="rotate(42 213 207)" fill="#93C5FD"/>
+
+                    <!-- Handle Metallic Ferrule Collar -->
+                    <rect x="206" y="196" width="22" height="24" rx="5" transform="rotate(42 206 196)" fill="#FFFFFF" stroke="#1E293B" stroke-width="3.5"/>
+                    <line x1="215" y1="201" x2="203" y2="215" stroke="#93C5FD" stroke-width="3"/>
+
+                    <!-- Modern Coral Red Handle + Sunny Yellow Accent Stripe -->
+                    <rect x="220" y="208" width="66" height="26" rx="13" transform="rotate(42 220 208)" fill="#F43F5E" stroke="#1E293B" stroke-width="3.5"/>
+                    <rect x="234" y="217" width="38" height="8" rx="4" transform="rotate(42 234 217)" fill="#FDE047"/>
+
+                    <!-- Lens Outer Drop Shadow -->
+                    <circle cx="171" cy="171" r="71" fill="#60A5FA" fill-opacity="0.45"/>
+
+                    <!-- Clipped Lens Interior: Sky Gradient + Growth Wave + Google Mini Pill + Glare -->
+                    <g clip-path="url(#hero-lens-clip)">
+                      <rect x="98" y="98" width="136" height="136" fill="url(#hero-lens-grad)"/>
+
+                      <!-- Subtle Data Grid Baseline -->
+                      <line x1="104" y1="196" x2="228" y2="196" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="4 4"/>
+                      <line x1="104" y1="170" x2="228" y2="170" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+                      <!-- Growth Wave Area & 4-Color Google Curve (Q3/2026 Peak) -->
+                      <path d="M104 210 C122 204, 134 186, 152 190 C170 194, 184 166, 200 144 C209 131, 217 124, 226 118 L226 232 L104 232 Z" fill="url(#hero-wave-fill)"/>
+                      <path d="M104 210 C122 204, 134 186, 152 190 C170 194, 184 166, 200 144 C209 131, 217 124, 226 118" stroke="url(#hero-wave-grad)" stroke-width="5.5" stroke-linecap="round"/>
+                      <circle cx="218" cy="124" r="5" fill="#10B981" stroke="#1E293B" stroke-width="2.2"/>
+
+                      <!-- Mini Google Pill Search Bar -->
+                      <rect x="114" y="142" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+                      <!-- 4 Google Dots -->
+                      <circle cx="127" cy="156" r="3" fill="#3B82F6"/>
+                      <circle cx="135" cy="156" r="3" fill="#F43F5E"/>
+                      <circle cx="143" cy="156" r="3" fill="#FACC15"/>
+                      <circle cx="151" cy="156" r="3" fill="#10B981"/>
+                      <!-- Blinking Mini AI Star + 2026 -->
+                      <path class="hero-ai-pulse" d="M167 148 L169 154 L175 156 L169 158 L167 164 L165 158 L159 156 L165 154 Z" fill="#1D4ED8"/>
+                      <text x="179" y="160.5" fill="#1E293B" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="12">2026</text>
+
+                      <!-- Sweeping Lens Glare Streaks -->
+                      <g class="hero-lens-glare">
+                        <rect x="130" y="75" width="18" height="190" transform="rotate(28 166 166)" fill="#FFFFFF" fill-opacity="0.7"/>
+                        <rect x="155" y="75" width="7" height="190" transform="rotate(28 166 166)" fill="#FFFFFF" fill-opacity="0.5"/>
+                      </g>
+                    </g>
+
+                    <!-- 2-Layer 3D Bezel -->
+                    <circle cx="166" cy="166" r="68" stroke="#1D4ED8" stroke-width="9"/>
+                    <circle cx="166" cy="166" r="72.5" stroke="#1E293B" stroke-width="3.5"/>
+                    <circle cx="166" cy="166" r="63.5" stroke="#1E293B" stroke-width="3"/>
+                    <path d="M119 132 A 58 58 0 0 1 174 109" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.85"/>
+                  </g>
+                </g>
+
+                <!-- 4. FIVE SATELLITE STICKERS (REPRESENTING 2026 TRENDS) -->
+                <g id="hero-satellites-parallax" class="hero-parallax-layer">
+                  <!-- Satellite 1: AI Mode 3-Star Sparkle Cluster (Top Right) -->
+                  <g class="hero-sat hero-sat-1">
+                    <g class="hero-ai-pulse">
+                      <path d="M292 42 L299 63 L320 70 L299 77 L292 98 L285 77 L264 70 L285 63 Z" fill="url(#hero-ai-grad)" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+                      <path d="M324 38 L327 45 L334 48 L327 51 L324 58 L321 51 L314 48 L321 45 Z" fill="#FDE047" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                      <path d="M262 34 L264 39 L269 41 L264 43 L262 48 L260 43 L255 41 L260 39 Z" fill="#38BDF8" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+                    </g>
+                  </g>
+
+                  <!-- Satellite 2: Vietnam Domestic Travel Pin (Bottom Left) -->
+                  <g transform="translate(44, 198)">
+                    <g class="hero-sat hero-sat-2">
+                      <path d="M22 4 C11 4 4 12 4 22 C4 34 22 48 22 48 C22 48 40 34 40 22 C40 12 33 4 22 4 Z" fill="#F43F5E" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+                      <circle cx="22" cy="21" r="7.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+                    </g>
+                  </g>
+
+                  <!-- Satellite 3: Concert & Lyrics Mini Vinyl / Music Note (Right Edge) -->
+                  <g transform="translate(296, 154) rotate(8)">
+                    <g class="hero-sat hero-sat-3">
+                      <circle cx="22" cy="22" r="20" fill="#1D4ED8" stroke="#1E293B" stroke-width="3"/>
+                      <circle cx="22" cy="22" r="13" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="6 4"/>
+                      <circle cx="22" cy="22" r="7" fill="#FACC15" stroke="#1E293B" stroke-width="2.5"/>
+                      <circle cx="22" cy="22" r="2.2" fill="#1E293B"/>
+                    </g>
+                  </g>
+
+                  <!-- Satellite 4: Gen Z Slang '#' Speech Bubble (Top Left) -->
+                  <g transform="translate(42, 62) rotate(-10)">
+                    <g class="hero-sat hero-sat-4">
+                      <rect x="0" y="0" width="46" height="36" rx="12" fill="#38BDF8" stroke="#1E293B" stroke-width="3"/>
+                      <path d="M14 35 L10 45 L24 35 Z" fill="#38BDF8" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+                      <path d="M18 9 L15 27 M29 9 L26 27 M11 15 H34 M10 22 H33" stroke="#FDE047" stroke-width="3.6" stroke-linecap="round"/>
+                    </g>
+                  </g>
+
+                  <!-- Satellite 5: World Cup / Global Sports Star Ball (Bottom Right near handle) -->
+                  <g transform="translate(274, 272)">
+                    <g class="hero-sat hero-sat-5">
+                      <circle cx="20" cy="20" r="18" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
+                      <polygon points="20,10 28,16 25,26 15,26 12,16" fill="#1D4ED8" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+                      <line x1="20" y1="2" x2="20" y2="10" stroke="#1E293B" stroke-width="2.2"/>
+                      <line x1="36" y1="14" x2="28" y2="16" stroke="#1E293B" stroke-width="2.2"/>
+                      <line x1="31" y1="34" x2="25" y2="26" stroke="#1E293B" stroke-width="2.2"/>
+                      <line x1="9" y1="34" x2="15" y2="26" stroke="#1E293B" stroke-width="2.2"/>
+                      <line x1="4" y1="14" x2="12" y2="16" stroke="#1E293B" stroke-width="2.2"/>
+                    </g>
+                  </g>
+                </g>
+
+                <!-- 5. UPGRADED "2026" GOOGLE BLUE STICKER (Overlapping bottom-left disc edge) -->
+                <g transform="translate(46, 266) rotate(-7)">
+                  <rect x="5" y="5" width="114" height="42" rx="21" fill="#FACC15"/>
+                  <rect x="0" y="0" width="114" height="42" rx="21" fill="#1D4ED8" stroke="#1E293B" stroke-width="3.5"/>
+                  <path d="M22 12 L24 18 L30 20 L24 22 L22 28 L20 22 L14 20 L20 18 Z" fill="#FDE047"/>
+                  <text x="38" y="29" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="22" letter-spacing="0.5">2026</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== MARQUEE RIBBON ==================== -->
+    <div id="marquee-ribbon" class="marquee-ribbon bg-risoBlue text-risoYellow py-3 border-b-[3px] border-ink select-none">
+      <div id="marquee-track" class="marquee-track font-extrabold text-sm sm:text-base tracking-wider uppercase">
+        <span class="mx-4" data-marquee-original="true">★ WORLD CUP</span>
+        <span class="mx-4 text-white">• GIÁ VÀNG THẾ GIỚI</span>
+        <span class="mx-4 text-rose-200">★ LÒ VI SÓNG</span>
+        <span class="mx-4 text-emerald-200">• 100% DU LỊCH NỘI ĐỊA</span>
+        <span class="mx-4 text-sky-200">★ CLAUDE &amp; CHATGPT</span>
+        <span class="mx-4 text-white">• CONCERT ANH TRAI VƯỢT NGÀN CHÔNG GAI</span>
+        <span class="mx-4 text-risoYellow">★ THỊT HEO QUAY DA GIÒN</span>
+        <span class="mx-4 text-rose-200">• CHẾ ĐỘ AI TRONG TÌM KIẾM</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="mx-4" aria-hidden="true" data-marquee-clone="true">★ WORLD CUP</span>
+        <span class="mx-4 text-white" aria-hidden="true">• GIÁ VÀNG THẾ GIỚI</span>
+        <span class="mx-4 text-rose-200" aria-hidden="true">★ LÒ VI SÓNG</span>
+        <span class="mx-4 text-emerald-200" aria-hidden="true">• 100% DU LỊCH NỘI ĐỊA</span>
+        <span class="mx-4 text-sky-200" aria-hidden="true">★ CLAUDE &amp; CHATGPT</span>
+        <span class="mx-4 text-white" aria-hidden="true">• CONCERT ANH TRAI VƯỢT NGÀN CHÔNG GAI</span>
+        <span class="mx-4 text-risoYellow" aria-hidden="true">★ THỊT HEO QUAY DA GIÒN</span>
+        <span class="mx-4 text-rose-200" aria-hidden="true">• CHẾ ĐỘ AI TRONG TÌM KIẾM</span>
+      </div>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main>
+
+      <!-- ==================== BLOCK 1: COBALT BLUE (CHUNG, TIN TỨC, LÀ GÌ) ==================== -->
+      <section class="riso-grain grad-cobalt py-12 px-4 sm:px-8 border-b-[3px] border-ink">
+        <div class="max-w-6xl mx-auto">
+          <div id="split-panels-1" class="flex flex-col lg:flex-row gap-5 items-stretch">
+            <div data-group="1" data-panel-id="chung" role="button" tabindex="0" aria-expanded="true" class="split-panel bg-paper text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow is-open">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#1D4ED8">Xu hướng chung</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="52" cy="52" r="34" fill="#DBEAFE" stroke="#111827" stroke-width="5"></circle><circle cx="52" cy="52" r="22" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"></circle><rect x="75" y="68" width="34" height="14" rx="7" transform="rotate(45 75 68)" fill="#FACC15" stroke="#111827" stroke-width="4"></rect></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Các sự kiện thể thao toàn cầu, chỉ số kinh tế, công cụ AI và tiện ích số công dân cùng đứng đầu xu hướng tìm kiếm chung.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">World Cup</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Thế vận hội mùa đông</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Giá vàng thế giới</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Claude</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Giá xăng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Best Vietnam food</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Sổ tay đảng viên điện tử</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">ChatGPT</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lionel Messi</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Đầu xuân tươi sáng</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">World Cup</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Thế vận hội mùa đông</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Giá vàng thế giới</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Claude</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#1D4ED8">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div data-group="1" data-panel-id="tintuc" role="button" tabindex="0" aria-expanded="false" class="split-panel panel-bg-amber bg-[#FEF3C7] text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#E11D48">Tin tức</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="18" y="20" width="72" height="80" rx="10" fill="#FFFFFF" stroke="#111827" stroke-width="4.5"></rect><rect x="18" y="20" width="72" height="22" rx="8" fill="#E11D48" stroke="#111827" stroke-width="4.5"></rect><rect x="90" y="36" width="14" height="64" rx="6" fill="#4285F4" stroke="#111827" stroke-width="4"></rect><rect x="28" y="52" width="26" height="24" rx="4" fill="#047857" stroke="#111827" stroke-width="3"></rect><line x1="60" y1="58" x2="80" y2="58" stroke="#111827" stroke-width="4" stroke-linecap="round"></line><line x1="60" y1="70" x2="80" y2="70" stroke="#111827" stroke-width="4" stroke-linecap="round"></line></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Người dân chủ động cập nhật chính sách và kỹ năng số cho sinh hoạt hằng ngày, định hướng các quyết định tài chính và phúc lợi, trong khi diễn biến thời tiết tiếp tục được theo dõi sát sao.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lương hưu</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Bão nhiệt đới Narra</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Đợt lạnh</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Nghị định 168/2024/nđ–cp</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Định danh điện tử</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">An toàn giao thông đường bộ</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Luật căn cước</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Cục An ninh mạng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lương tối thiểu</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Ngày Văn hóa Việt Nam</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Lương hưu</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Bão nhiệt đới Narra</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Đợt lạnh</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Nghị định 168/2024/nđ–cp</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#E11D48">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div data-group="1" data-panel-id="lagi" role="button" tabindex="0" aria-expanded="false" class="split-panel panel-bg-mint bg-[#ECFDF5] text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#047857">Là gì</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="#E11D48" stroke="#111827" stroke-width="4.5"></circle><circle cx="60" cy="60" r="32" fill="#1D4ED8" stroke="#111827" stroke-width="3.5"></circle><path d="M50 48C50 42 54.5 38 60.5 38C66.5 38 71 42 71 47C71 51.5 67 54 63.5 56.5C61 58 60 60 60 64V66" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"></path><circle cx="60" cy="77" r="4.5" fill="#FACC15"></circle></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Sự tò mò trải rộng từ nhiên liệu, công cụ số, tin tức đến công nghệ doanh nghiệp và y tế.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">HDPE</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Xăng E10</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Hợp đồng kỳ nghỉ</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">VACT</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Nghị định 46</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">El nino</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Esim</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">CRM</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">API</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">HPV</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">HDPE</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Xăng E10</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Hợp đồng kỳ nghỉ</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">VACT</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#047857">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BLOCK 2: MARIGOLD ORANGE (GEN Z, CÁCH LÀM, DU LỊCH) ==================== -->
+      <section class="riso-grain grad-marigold py-12 px-4 sm:px-8 border-b-[3px] border-ink">
+        <div class="max-w-6xl mx-auto">
+          <div id="split-panels-2" class="flex flex-col lg:flex-row gap-5 items-stretch">
+            <div data-group="2" data-panel-id="genz" role="button" tabindex="0" aria-expanded="true" class="split-panel bg-paper text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow is-open">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#1D4ED8">Từ vựng Gen Z</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="14" y="20" width="92" height="66" rx="22" fill="#4285F4" stroke="#111827" stroke-width="4.5"></rect><path d="M34 86L22 104L50 86H34Z" fill="#4285F4" stroke="#111827" stroke-width="4.5" stroke-linejoin="round"></path><path d="M52 36L45 70M74 36L67 70M38 48H82M36 60H80" stroke="#FACC15" stroke-width="7" stroke-linecap="round"></path></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Các cách diễn đạt lan truyền nhanh phản ánh nhu cầu bắt nhịp ngôn ngữ giới trẻ đang đổi mới liên tục.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lốp</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lò vi sóng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Peak</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Manifest</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Ủ tê</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Fomo</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Move on</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Suộc</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Khê</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Chan đê</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Lốp</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Lò vi sóng</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Peak</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Manifest</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#1D4ED8">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div data-group="2" data-panel-id="cachlam" role="button" tabindex="0" aria-expanded="false" class="split-panel panel-bg-cream bg-[#FFFDF7] text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#C2410C">Cách làm</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><path d="M40 28C40 22 45 20 45 14M60 26C60 20 65 18 65 12M80 28C80 22 85 20 85 14" stroke="#E11D48" stroke-width="5" stroke-linecap="round"></path><rect x="24" y="48" width="72" height="50" rx="14" fill="#047857" stroke="#111827" stroke-width="4.5"></rect><rect x="14" y="54" width="12" height="14" rx="5" fill="#FACC15" stroke="#111827" stroke-width="4"></rect><rect x="94" y="54" width="12" height="14" rx="5" fill="#FACC15" stroke="#111827" stroke-width="4"></rect><path d="M22 48C22 39 39 34 60 34C81 34 98 39 98 48H22Z" fill="#FACC15" stroke="#111827" stroke-width="4.5" stroke-linejoin="round"></path><circle cx="60" cy="30" r="6" fill="#E11D48" stroke="#111827" stroke-width="3.5"></circle></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Google Tìm kiếm tiếp tục giữ vai trò cẩm nang ẩm thực giúp gìn giữ hương vị truyền thống và chuẩn bị các món ăn quen thuộc gần các dịp Lễ.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Thịt heo quay da giòn</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Mứt dừa</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Bò kho</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Dừa non</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Pate</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Vịt om sấu</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Kim chi</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Chả giò</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Giò thủ</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Tai heo cuộn bắp bò</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Thịt heo quay da giòn</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Mứt dừa</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Bò kho</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Dừa non</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#C2410C">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div data-group="2" data-panel-id="dulich" role="button" tabindex="0" aria-expanded="false" class="split-panel panel-bg-rose bg-[#FFF1F2] text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#E11D48">Du lịch</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#FAF8F2" stroke="#111827" stroke-width="4"></circle><path d="M18 68L102 26L84 90L60 72L44 86V66L18 68Z" fill="#FFFFFF" stroke="#111827" stroke-width="4" stroke-linejoin="round"></path><path d="M102 26L44 66L60 72L102 26Z" fill="#E11D48"></path><path d="M44 66V86L56 70L44 66Z" fill="#1D4ED8"></path></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Xu hướng ưu tiên các trải nghiệm dễ tiếp cận, gắn với bản sắc địa phương tiếp tục thể hiện rõ khi cả mười điểm đến xu hướng hàng đầu đều nằm trong nước.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Sapa</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Hạ Long</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Đà Nẵng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Đà Lạt</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Vũng Tàu</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">An Giang</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Ninh Bình</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Tà Đùng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Núi Bà Đen Tây Ninh</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Gò Công</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Sapa</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Hạ Long</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Đà Nẵng</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Đà Lạt</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#E11D48">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BLOCK 3: CRIMSON RED (CONCERT, PHIM ẢNH, LỜI BÀI HÁT) ==================== -->
+      <section class="riso-grain grad-crimson py-12 px-4 sm:px-8 border-b-[3px] border-ink">
+        <div class="max-w-6xl mx-auto">
+          <div id="split-panels-3" class="flex flex-col lg:flex-row gap-5 items-stretch">
+            <div data-group="3" data-panel-id="concert" role="button" tabindex="0" aria-expanded="true" class="split-panel bg-paper text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow is-open">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#E11D48">Concert</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="48" cy="64" r="32" fill="#1D4ED8" stroke="#111827" stroke-width="4"></circle><circle cx="48" cy="64" r="10" fill="#FFFFFF" stroke="#111827" stroke-width="3"></circle><rect x="48" y="22" width="52" height="74" rx="8" fill="#E11D48" stroke="#111827" stroke-width="4"></rect><circle cx="74" cy="52" r="14" fill="#FACC15" stroke="#111827" stroke-width="3"></circle><line x1="60" y1="78" x2="88" y2="78" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></line></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Củng cố bước trưởng thành rõ nét của thị trường biểu diễn âm nhạc trực tiếp tại Việt Nam; các chương trình sản xuất trong nước tạo sức hút mạnh mẽ, đứng ngang hàng với các chuyến lưu diễn quốc tế lớn.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="mb-4 p-3 rounded-2xl bg-white border-2 border-ink">
+                    <div class="flex items-center justify-between gap-2 text-xs sm:text-sm font-extrabold text-ink mb-1.5">
+                      <span>70% Nội địa (7)</span>
+                      <span>30% Quốc tế (3)</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full border-2 border-ink overflow-hidden flex">
+                      <div class="h-full bg-risoRed" style="width: 70%"></div>
+                      <div class="h-full bg-risoBlue" style="width: 30%"></div>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Bigbang</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Thanh Xuân</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Anh Trai Vượt Ngàn Chông Gai</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Tinh Hà Say Hi</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Âm Vang Tổ Quốc</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Kosmik</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert EXO</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert Her</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert HIEUTHUHAI</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Concert BTS</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Concert Bigbang</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Concert Thanh Xuân</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Concert Anh Trai Vượt Ngàn Chông Gai</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Concert Tinh Hà Say Hi</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#E11D48">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div data-group="3" data-panel-id="phimanh" role="button" tabindex="0" aria-expanded="false" class="split-panel panel-bg-sky bg-[#EFF6FF] text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#C2410C">Phim ảnh</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="18" y="44" width="84" height="54" rx="10" fill="#FACC15" stroke="#111827" stroke-width="4.5"></rect><path d="M16 38L96 20L100 38L20 56L16 38Z" fill="#E11D48" stroke="#111827" stroke-width="4.5" stroke-linejoin="round"></path><path d="M36 33L48 30L42 50L30 53L36 33Z" fill="#FFFFFF"></path><path d="M62 28L74 25L68 45L56 48L62 28Z" fill="#FFFFFF"></path><rect x="30" y="60" width="60" height="8" rx="4" fill="#FFFFFF" stroke="#111827" stroke-width="2.5"></rect></svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Các bộ phim châu Á chiếm trọn sự chú ý của khán giả và người tìm kiếm, dẫn đầu là các bộ phim Trung Quốc nổi bật; song song đó là nhiều tác phẩm truyền hình Hàn Quốc được yêu thích.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Đầu xuân tươi sáng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Trục ngọc</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Đặc vụ Kim tái khởi động</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Bài học đáng đời</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lời đề nghị của công tố viên</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Doctor X</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Ngọc điệm thu</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lan hương như cố</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Nguyệt lân ỷ kỷ</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Chủ tịch tập sự</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Đầu xuân tươi sáng</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Trục ngọc</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Đặc vụ Kim tái khởi động</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Bài học đáng đời</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#C2410C">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div data-group="3" data-panel-id="loibaihat" role="button" tabindex="0" aria-expanded="false" class="split-panel panel-bg-mint bg-[#ECFDF5] text-ink rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between overflow-hidden focus:outline-none focus-visible:ring-4 focus-visible:ring-risoYellow">
+              <div class="min-w-0">
+                <div class="panel-head">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-tight" style="background:#1D4ED8">Lời bài hát</h3>
+                  </div>
+                  <div class="panel-svg-wrap"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                <path d="M46 84V28L94 18V74" stroke="#111827" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M46 84V28L94 18V74" stroke="#1D4ED8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M46 43L94 33" stroke="#111827" stroke-width="12" stroke-linecap="round"></path>
+                <path d="M46 43L94 33" stroke="#FACC15" stroke-width="5" stroke-linecap="round"></path>
+                <ellipse cx="38" cy="86" rx="15" ry="11" fill="#1D4ED8" stroke="#111827" stroke-width="4.5"></ellipse>
+                <ellipse cx="86" cy="76" rx="15" ry="11" fill="#E11D48" stroke="#111827" stroke-width="4.5"></ellipse>
+              </svg></div>
+                </div>
+
+                <p class="text-sm sm:text-base font-normal text-slate-700 mb-5 leading-relaxed">Cảm xúc, ca từ và cách kể chuyện bằng âm nhạc Việt tiếp tục chạm đến đông đảo khán giả.</p>
+
+                <!-- OPEN STATE BODY -->
+                <div class="panel-open-body">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">1</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Tìm em</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">2</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Lưu niên</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">3</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Không môn đăng hộ đối</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Mắt bão</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">MRT</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Secret</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Giá như anh là em</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">3 phải 6 đừng</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Trạng thái mộng mơ</span>
+                      </div>
+                    </div>
+                    <div class="keyword-card flex items-start gap-2.5 p-2.5 rounded-xl bg-white border-2 border-ink">
+                      <span class="w-6 h-6 mt-0.5 rounded-full text-xs font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                      <div class="min-w-0 flex-1">
+                        <span class="block text-sm sm:text-base font-bold text-ink leading-snug">Come my way</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- COLLAPSED STATE BODY -->
+                <div class="panel-closed-body">
+                  <div class="space-y-2">
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#1</span>
+                      <span class="truncate min-w-0 flex-1">Tìm em</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#2</span>
+                      <span class="truncate min-w-0 flex-1">Lưu niên</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#3</span>
+                      <span class="truncate min-w-0 flex-1">Không môn đăng hộ đối</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-sm font-semibold text-slate-800 min-w-0">
+                      <span class="font-display text-xs sm:text-sm px-1.5 py-0.5 rounded bg-ink text-white shrink-0">#4</span>
+                      <span class="truncate min-w-0 flex-1">Mắt bão</span>
+                    </div>
+                    <div class="pt-2">
+                      <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border-2 border-ink shadow-[2px_2px_0px_#111827] text-xs sm:text-sm font-black uppercase tracking-wider" style="color:#1D4ED8">Xem Top 10 ➔</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BLOCK 4: EMERALD TEAL (AI MODE — 5 BOARDS) ==================== -->
+      <section class="riso-grain grad-emerald py-14 px-4 sm:px-8 border-b-[3px] border-ink">
+        <div class="max-w-6xl mx-auto">
+          <!-- Intro Bar Directly on Emerald Background -->
+          <div class="mb-8 sm:mb-10">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div class="min-w-0 flex-1 max-w-4xl">
+                <span class="inline-block bg-ink text-risoYellow text-xs sm:text-sm font-black uppercase tracking-wider px-3 py-1 rounded-full border-2 border-ink shadow-[3px_3px_0px_#FACC15] mb-3">
+                  AI Mode
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-ink leading-[1.2]">
+                  Top truy vấn nhiều nhất trong <span class="inline-block bg-risoYellow text-ink px-3 py-0.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 mx-0.5">Chế độ AI</span> của Google Tìm kiếm
+                </h2>
+                <p class="text-base sm:text-lg font-semibold text-ink mt-3 max-w-3xl leading-relaxed">
+                  Các dữ liệu này cho thấy bước chuyển rõ nét trong hành vi tìm kiếm, khi người dùng nhập truy vấn dài hơn và đặt thêm câu hỏi nối tiếp để nhận phản hồi sát với nhu cầu cá nhân.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 AI Topic Cards (Balanced 2-col Tablet & 3-col Desktop) -->
+          <div id="ai-sticker-boards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="ai-board-card bg-paper rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between">
+              <div class="min-w-0">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-snug" style="background:#C2410C">Top tiêu chí quán ăn</h3>
+                  </div>
+                  <svg class="ai-board-svg w-16 h-16 sm:w-24 sm:h-24 -mt-1 -mr-1 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="62" cy="64" r="44" fill="#111827"></circle><circle cx="58" cy="60" r="44" fill="#FACC15" stroke="#111827" stroke-width="4.5"></circle><circle cx="58" cy="60" r="32" fill="#FAF8F2" stroke="#111827" stroke-width="4"></circle><circle cx="58" cy="60" r="25" stroke="#C2410C" stroke-width="2.5" stroke-dasharray="5 4"></circle><ellipse cx="58" cy="64" rx="17" ry="12" fill="#FDBA74" stroke="#111827" stroke-width="3.5"></ellipse><path d="M46 60C50 53 66 53 70 60" stroke="#C2410C" stroke-width="3.5" stroke-linecap="round"></path><circle cx="54" cy="58" r="4" fill="#E11D48" stroke="#111827" stroke-width="2.5"></circle><path d="M63 54C67 50 72 52 70 57C67 59 63 57 63 54Z" fill="#047857" stroke="#111827" stroke-width="2.5"></path><path d="M22 26V94" stroke="#111827" stroke-width="9" stroke-linecap="round"></path><path d="M17 26V46C17 51 22 54 22 54M27 26V46C27 51 22 54 22 54M22 26V54" stroke="#E2E8F0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></path><rect x="17" y="62" width="10" height="32" rx="5" fill="#C2410C" stroke="#111827" stroke-width="3.5"></rect><path d="M98 24C104 28 106 44 102 58H94V24H98Z" fill="#E2E8F0" stroke="#111827" stroke-width="4" stroke-linejoin="round"></path><rect x="93" y="58" width="10" height="36" rx="5" fill="#1D4ED8" stroke="#111827" stroke-width="3.5"></rect><path d="M48 34C48 30 51 28 51 24M58 32C58 28 61 26 61 22M68 34C68 30 71 28 71 24" stroke="#E11D48" stroke-width="3.5" stroke-linecap="round"></path></svg>
+                </div>
+                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Người dùng không chỉ tìm theo tên quán mà còn mô tả cụ thể không gian, yếu tố cảm xúc, mức giá và bối cảnh sử dụng.</p>
+                <div class="flex flex-wrap gap-2">
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">1</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán ăn ngon gần đây</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">2</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán ăn gia đình ấm cúng</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#C2410C">3</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán cà phê view đẹp để check-in</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán ăn đêm đang mở cửa</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                    <span class="leading-snug min-w-0 flex-1">Nhà hàng lãng mạn cho buổi hẹn hò</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán ăn chay ngon gần đây</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán cà phê yên tĩnh để làm việc</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                    <span class="leading-snug min-w-0 flex-1">Buffet nướng lẩu ngon bổ rẻ</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                    <span class="leading-snug min-w-0 flex-1">Nhà hàng có phòng riêng</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                    <span class="leading-snug min-w-0 flex-1">Quán ăn vỉa hè ngon rẻ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ai-board-card bg-paper rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between">
+              <div class="min-w-0">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-snug" style="background:#E11D48">Top tiêu chí quà tặng</h3>
+                  </div>
+                  <svg class="ai-board-svg w-16 h-16 sm:w-24 sm:h-24 -mt-1 -mr-1 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="22" y="48" width="76" height="52" rx="10" fill="#E11D48" stroke="#111827" stroke-width="4.5"></rect><rect x="16" y="34" width="88" height="20" rx="6" fill="#FACC15" stroke="#111827" stroke-width="4.5"></rect><rect x="52" y="34" width="16" height="66" fill="#4285F4" stroke="#111827" stroke-width="4"></rect><circle cx="46" cy="24" r="10" fill="#047857" stroke="#111827" stroke-width="4"></circle><circle cx="74" cy="24" r="10" fill="#047857" stroke="#111827" stroke-width="4"></circle></svg>
+                </div>
+                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Các truy vấn chuyển dần sang các câu hỏi gắn với từng mối quan hệ cụ thể và mang tính cá nhân hoá.</p>
+                <div class="flex flex-wrap gap-2">
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">1</span>
+                    <span class="leading-snug min-w-0 flex-1">Quà tặng mẹ ngày sinh nhật</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">2</span>
+                    <span class="leading-snug min-w-0 flex-1">Hộp quà tặng Tết cao cấp</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#E11D48">3</span>
+                    <span class="leading-snug min-w-0 flex-1">Quà tặng bạn gái ý nghĩa</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                    <span class="leading-snug min-w-0 flex-1">Quà tặng sinh nhật bạn thân</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                    <span class="leading-snug min-w-0 flex-1">Quà tặng công nghệ độc đáo</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                    <span class="leading-snug min-w-0 flex-1">Set quà tặng chăm sóc da</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                    <span class="leading-snug min-w-0 flex-1">Quà tặng cho nam giới</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                    <span class="leading-snug min-w-0 flex-1">Tặng quà mẹ ngày 8 tháng 3</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                    <span class="leading-snug min-w-0 flex-1">Quà tặng sếp dịp cuối năm</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                    <span class="leading-snug min-w-0 flex-1">Thẻ quà tặng mua sắm online</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ai-board-card bg-paper rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between">
+              <div class="min-w-0">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-snug" style="background:#1D4ED8">Top tiêu chí du lịch</h3>
+                  </div>
+                  <svg class="ai-board-svg w-16 h-16 sm:w-24 sm:h-24 -mt-1 -mr-1 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="44" fill="#DBEAFE" stroke="#111827" stroke-width="4.5"></circle><polygon points="60,22 72,56 60,98 48,56" fill="#E11D48" stroke="#111827" stroke-width="3.5" stroke-linejoin="round"></polygon><polygon points="60,22 72,56 48,56" fill="#1D4ED8" stroke="#111827" stroke-width="3.5" stroke-linejoin="round"></polygon><circle cx="60" cy="58" r="7" fill="#FACC15" stroke="#111827" stroke-width="3"></circle></svg>
+                </div>
+                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Thay vì chỉ gọi tên điểm đến, các truy vấn chú trọng đa yếu tố hơn như nhịp độ chuyến đi, phương thức, tính an toàn hay trải nghiệm cá nhân.</p>
+                <div class="flex flex-wrap gap-2">
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">1</span>
+                    <span class="leading-snug min-w-0 flex-1">Địa điểm du lịch đẹp</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">2</span>
+                    <span class="leading-snug min-w-0 flex-1">Du lịch nghỉ dưỡng gần đây</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#1D4ED8">3</span>
+                    <span class="leading-snug min-w-0 flex-1">Du lịch biển giá rẻ</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                    <span class="leading-snug min-w-0 flex-1">Tour du lịch Sa Pa và Đà Lạt</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                    <span class="leading-snug min-w-0 flex-1">Điểm du lịch cho gia đình</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                    <span class="leading-snug min-w-0 flex-1">Du lịch phượt bằng xe máy</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                    <span class="leading-snug min-w-0 flex-1">Nghỉ dưỡng resort ven biển</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                    <span class="leading-snug min-w-0 flex-1">Khám phá thiên nhiên hoang sơ</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                    <span class="leading-snug min-w-0 flex-1">Chuyến đi trốn cuối tuần</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                    <span class="leading-snug min-w-0 flex-1">Du lịch một mình an toàn</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ai-board-card bg-paper rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between md:col-span-2 lg:col-span-2">
+              <div class="min-w-0">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-snug" style="background:#B45309">Giải thích tình tiết phim truyền hình và điện ảnh</h3>
+                  </div>
+                  <svg class="ai-board-svg w-16 h-16 sm:w-24 sm:h-24 -mt-1 -mr-1 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M12 86C24 94 38 96 52 92L48 104C32 108 18 105 8 96Z" fill="#111827"></path>
+            <rect x="16" y="92" width="6" height="5" rx="1" transform="rotate(14 16 92)" fill="#FAF8F2"></rect>
+            <rect x="27" y="95" width="6" height="5" rx="1" transform="rotate(8 27 95)" fill="#FAF8F2"></rect>
+            <rect x="38" y="95" width="6" height="5" rx="1" transform="rotate(-4 38 95)" fill="#FAF8F2"></rect>
+            <circle cx="54" cy="56" r="37" fill="#111827"></circle>
+            <circle cx="50" cy="52" r="37" fill="#FACC15" stroke="#111827" stroke-width="4.5"></circle>
+            <circle cx="50" cy="52" r="29" stroke="#B45309" stroke-width="2.5" stroke-dasharray="6 4"></circle>
+            <circle cx="50" cy="52" r="11" fill="#111827"></circle>
+            <circle cx="50" cy="52" r="4.5" fill="#FACC15"></circle>
+            <circle cx="50" cy="27" r="6.5" fill="#FAF8F2" stroke="#111827" stroke-width="3.2"></circle>
+            <circle cx="50" cy="77" r="6.5" fill="#FAF8F2" stroke="#111827" stroke-width="3.2"></circle>
+            <circle cx="25" cy="52" r="6.5" fill="#FAF8F2" stroke="#111827" stroke-width="3.2"></circle>
+            <circle cx="75" cy="52" r="6.5" fill="#FAF8F2" stroke="#111827" stroke-width="3.2"></circle>
+            <circle cx="32" cy="34" r="4" fill="#E11D48" stroke="#111827" stroke-width="2.5"></circle>
+            <circle cx="68" cy="34" r="4" fill="#1D4ED8" stroke="#111827" stroke-width="2.5"></circle>
+            <circle cx="79" cy="73" r="24" fill="#1D4ED8" stroke="#111827" stroke-width="4.5"></circle>
+            <circle cx="79" cy="73" r="18" fill="#DBEAFE" stroke="#111827" stroke-width="3"></circle>
+            <path d="M67 65C70 60 75 58 80 58" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"></path>
+            <path d="M73 67C73 63.5 75.5 61.5 79 61.5C82.5 61.5 85 63.5 85 66.8C85 69.5 83 71 80.8 72.3C79.6 73 79 74 79 75.8V78" stroke="#1D4ED8" stroke-width="4.2" stroke-linecap="round"></path>
+            <circle cx="79" cy="83.5" r="2.8" fill="#E11D48"></circle>
+            <rect x="93" y="87" width="8" height="10" rx="2" transform="rotate(42 93 87)" fill="#FACC15" stroke="#111827" stroke-width="3"></rect>
+            <rect x="99" y="93" width="16" height="10" rx="5" transform="rotate(42 99 93)" fill="#C2410C" stroke="#111827" stroke-width="3.5"></rect>
+            <path d="M98 20L100 26L106 28L100 30L98 36L96 30L90 28L96 26Z" fill="#E11D48" stroke="#111827" stroke-width="2.2" stroke-linejoin="round"></path>
+            <circle cx="16" cy="20" r="4" fill="#1D4ED8" stroke="#111827" stroke-width="2.5"></circle>
+          </svg>
+                </div>
+                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Khán giả xem Chế độ AI như một không gian trao đổi sau khi phim khép lại để giải mã các lớp cốt truyện và chi tiết biểu tượng.</p>
+                <div class="flex flex-wrap gap-2">
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#B45309">1</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cú twist cái kết phim Squid Game</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#B45309">2</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích chi tiết căn hầm ở cuối phim Parasite</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#B45309">3</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cái kết và hiệu ứng giãn nở thời gian trong phim Interstellar</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cú twist cái kết phim Shutter Island</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích ý nghĩa con quay hồi chuyển ở cuối phim Inception</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                    <span class="leading-snug min-w-0 flex-1">So sánh cái kết của phim Other Mommy và Coraline</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cái kết phim Dune 2</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cuộc trò chuyện cuối phim với Einstein trong Oppenheimer</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cái kết phim Better Call Saul</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                    <span class="leading-snug min-w-0 flex-1">Giải thích cái kết phim Breaking Bad</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ai-board-card bg-paper rounded-3xl p-5 sm:p-6 riso-card flex flex-col justify-between">
+              <div class="min-w-0">
+                <div class="flex items-start justify-between gap-3 mb-3">
+                  <div class="min-w-0">
+                    <h3 class="inline-block text-lg sm:text-xl font-black text-white px-3.5 py-1.5 rounded-xl border-2 border-ink shadow-[3px_3px_0px_#111827] -rotate-1 leading-snug" style="background:#047857">Truyền thống ngày lễ</h3>
+                  </div>
+                  <svg class="ai-board-svg w-16 h-16 sm:w-24 sm:h-24 -mt-1 -mr-1 shrink-0" viewBox="0 0 120 120" fill="none" aria-hidden="true"><rect x="24" y="34" width="74" height="70" rx="14" transform="rotate(-4 24 34)" fill="#111827"></rect><g transform="rotate(-4 58 66)"><rect x="20" y="30" width="74" height="70" rx="14" fill="#047857" stroke="#111827" stroke-width="4.5"></rect><path d="M24 34L42 52M90 34L72 52M24 96L42 78M90 96L72 78" stroke="#064E3B" stroke-width="3.5" stroke-linecap="round"></path><path d="M30 48H42M72 48H84M30 82H42M72 82H84" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"></path><rect x="47" y="28" width="20" height="74" fill="#FACC15" stroke="#111827" stroke-width="3.5"></rect><line x1="57" y1="30" x2="57" y2="100" stroke="#B45309" stroke-width="2" stroke-dasharray="4 4"></line><rect x="18" y="55" width="78" height="20" fill="#FACC15" stroke="#111827" stroke-width="3.5"></rect><line x1="20" y1="65" x2="94" y2="65" stroke="#B45309" stroke-width="2" stroke-dasharray="4 4"></line><rect x="49" y="57" width="16" height="16" rx="4" fill="#FDE047" stroke="#111827" stroke-width="3.5"></rect><circle cx="57" cy="65" r="3" fill="#C2410C"></circle></g><path d="M72 22C66 16 68 10 74 12C78 14 78 20 72 22Z" fill="#10B981" stroke="#111827" stroke-width="3"></path><path d="M100 40C106 38 110 42 106 47C102 50 98 46 100 40Z" fill="#10B981" stroke="#111827" stroke-width="3"></path><circle cx="88" cy="20" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="97" cy="27" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="93" cy="37" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="82" cy="37" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="78" cy="27" r="8" fill="#E11D48" stroke="#111827" stroke-width="3"></circle><circle cx="88" cy="29" r="6" fill="#FACC15" stroke="#111827" stroke-width="2.5"></circle><circle cx="18" cy="28" r="4.5" fill="#FACC15" stroke="#111827" stroke-width="2.5"></circle><circle cx="104" cy="96" r="4.5" fill="#1D4ED8" stroke="#111827" stroke-width="2.5"></circle></svg>
+                </div>
+                <p class="text-sm font-normal text-slate-700 mb-4 leading-relaxed">Chế độ AI góp phần kết nối và lưu giữ ký ức văn hóa qua các thế hệ.</p>
+                <div class="flex flex-wrap gap-2">
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">1</span>
+                    <span class="leading-snug min-w-0 flex-1">Lịch nghỉ Tết 2026 tại Việt Nam</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">2</span>
+                    <span class="leading-snug min-w-0 flex-1">Truyền thống nấu bánh chưng ngày Tết</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#047857">3</span>
+                    <span class="leading-snug min-w-0 flex-1">Truyền thống bày biện bàn ăn Tết Nguyên Đán</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">4</span>
+                    <span class="leading-snug min-w-0 flex-1">Phong tục cúng ông Công ông Táo</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">5</span>
+                    <span class="leading-snug min-w-0 flex-1">Phong tục xông đất đầu năm</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">6</span>
+                    <span class="leading-snug min-w-0 flex-1">Bánh trung thu gia đình</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">7</span>
+                    <span class="leading-snug min-w-0 flex-1">Truyền thống Giỗ Tổ Hùng Vương</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">8</span>
+                    <span class="leading-snug min-w-0 flex-1">Truyền thống tặng hoa ngày Nhà giáo Việt Nam</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">9</span>
+                    <span class="leading-snug min-w-0 flex-1">Truyền thống báo hiếu dịp lễ Vu Lan</span>
+                  </div>
+                  <div class="ai-query-chip max-w-full text-left px-3 py-2 rounded-xl bg-white text-ink border-2 border-ink text-sm font-medium shadow-[2px_2px_0px_#111827] flex items-start gap-2">
+                    <span class="w-5 h-5 mt-0.5 rounded-full text-[11px] font-black flex items-center justify-center shrink-0 text-white" style="background:#111827">10</span>
+                    <span class="leading-snug min-w-0 flex-1">Món ăn truyền thống Tết Hàn Thực</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER: QUOTE & SOURCE ==================== -->
+    <footer class="riso-grain bg-paper py-12 px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <div class="quote-bg-yellow bg-[#FEF08A] rounded-3xl p-6 sm:p-9 riso-card mb-8">
+          <div class="space-y-3 text-base sm:text-xl font-medium text-ink leading-relaxed mb-6">
+            <p>
+              “Year in Search 2026 đánh dấu một bước chuyển mình đầy ý nghĩa trong cách người dùng tại Việt Nam tìm kiếm thông tin. Được thúc đẩy bởi các tính năng AI, tốc độ tăng trưởng các lượt tìm kiếm của Google so với cùng kỳ năm trước đã chạm mức <strong class="font-extrabold text-ink">cao nhất trong 5 năm</strong> vào quý 3 năm nay, với các truy vấn trong Chế độ AI (AI Mode) có độ dài trung bình <strong class="font-extrabold text-ink">gấp ba lần</strong> so với tìm kiếm trước đó.
+            </p>
+            <p>
+              Tại Việt Nam, chúng tôi nhìn thấy rõ điều đó qua cách Google Tìm kiếm tiếp tục phản ánh nhịp đập chung của cả nước, trong khi Chế độ AI giúp người dùng chuyển hóa những câu hỏi giàu ngữ cảnh hơn thành các quyết định thấu đáo hằng ngày. Sự dịch chuyển này phản ánh sự trưởng thành của cộng đồng về mặt số hóa — sẵn sàng đón nhận công nghệ mới, không phải để thay thế sự tò mò của con người, mà để đưa ra những quyết định có chủ đích hơn và kết nối sâu sắc hơn với thế giới xung quanh”.
+            </p>
+          </div>
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-full bg-ink text-risoYellow font-display font-bold flex items-center justify-center text-sm shrink-0">MW</div>
+            <div class="min-w-0 flex-1">
+              <div class="text-base font-extrabold text-ink">Ông Marc Woo</div>
+              <div class="text-sm font-medium text-amber-950">Tổng Giám đốc Google Việt Nam</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center text-sm text-slate-700 font-normal space-y-2 max-w-3xl mx-auto leading-relaxed">
+          <p><strong class="font-bold text-ink">Nguồn:</strong> Thông cáo báo chí Google <em>Year in Search 2026 </em> tại Việt Nam.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ---------- STATE FOR 3 EXPANDING SPLIT PANEL GROUPS (9 CATEGORIES) ----------
+      const PANEL_STATE = {
+        1: { containerId: 'split-panels-1', openId: 'chung' },
+        2: { containerId: 'split-panels-2', openId: 'genz' },
+        3: { containerId: 'split-panels-3', openId: 'concert' }
+      };
+
+      const desktopMQ = window.matchMedia('(min-width: 1024px)');
+
+      // ==================== IFRAME-RESIZER SYNC ====================
+      let resizeRaf = 0;
+      function notifyIframeResize() {
+        if (window.parentIFrame && typeof window.parentIFrame.size === 'function') {
+          try {
+            window.parentIFrame.size();
+          } catch (e) {
+            // Ignore cross-origin / detached iframe errors
+          }
+        }
+      }
+
+      function scheduleIframeResize() {
+        if (resizeRaf) cancelAnimationFrame(resizeRaf);
+        resizeRaf = requestAnimationFrame(() => {
+          resizeRaf = 0;
+          notifyIframeResize();
+        });
+      }
+
+      // ==================== EXPANDING SPLIT PANELS (DESKTOP INTERACTIVE / MOBILE-TABLET ALL OPEN) ====================
+      function syncPanelResponsiveState() {
+        const isDesktop = desktopMQ.matches;
+        document.querySelectorAll('.split-panel').forEach((panelEl) => {
+          if (isDesktop) {
+            panelEl.setAttribute('role', 'button');
+            panelEl.setAttribute('tabindex', '0');
+            panelEl.setAttribute('aria-expanded', panelEl.classList.contains('is-open') ? 'true' : 'false');
+          } else {
+            panelEl.removeAttribute('role');
+            panelEl.removeAttribute('tabindex');
+            panelEl.setAttribute('aria-expanded', 'true');
+          }
+        });
+        notifyIframeResize();
+        scheduleIframeResize();
+      }
+
+      function openGroupPanel(groupKey, panelId) {
+        if (!desktopMQ.matches) return;
+        const group = PANEL_STATE[groupKey];
+        if (!group || !panelId || group.openId === panelId) return;
+        group.openId = panelId;
+
+        const wrap = document.getElementById(group.containerId);
+        if (!wrap) return;
+        const panels = wrap.querySelectorAll('.split-panel');
+
+        panels.forEach((el) => {
+          const isTarget = el.dataset.panelId === panelId;
+          el.classList.toggle('is-open', isTarget);
+          el.setAttribute('aria-expanded', isTarget ? 'true' : 'false');
+        });
+
+        notifyIframeResize();
+        setTimeout(notifyIframeResize, 220);
+        setTimeout(notifyIframeResize, 500);
+      }
+
+      function initGroupPanels(groupKey) {
+        const group = PANEL_STATE[groupKey];
+        if (!group) return;
+        const wrap = document.getElementById(group.containerId);
+        if (!wrap) return;
+
+        wrap.querySelectorAll('.split-panel').forEach((panelEl) => {
+          const panelId = panelEl.dataset.panelId;
+          if (!panelId) return;
+
+          panelEl.addEventListener('click', () => {
+            if (!desktopMQ.matches) return;
+            openGroupPanel(groupKey, panelId);
+          });
+          panelEl.addEventListener('keydown', (e) => {
+            if (!desktopMQ.matches) return;
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openGroupPanel(groupKey, panelId);
+            }
+          });
+          panelEl.addEventListener('transitionend', (e) => {
+            if (e.propertyName === 'flex-grow') {
+              scheduleIframeResize();
+            }
+          });
+        });
+      }
+
+      // ==================== SEAMLESS MARQUEE (SAFARI/iOS + POINTER-AWARE) ====================
+      function initMarquee() {
+        const ribbon = document.getElementById('marquee-ribbon');
+        const track = document.getElementById('marquee-track');
+        if (!ribbon || !track) return;
+
+        const firstOriginal = track.querySelector('[data-marquee-original]');
+        const firstClone = track.querySelector('[data-marquee-clone]');
+        if (!firstOriginal || !firstClone) return;
+
+        // Capture one full original set of spans for ultra-wide screen padding (e.g. 1920px+)
+        const allSpans = Array.prototype.slice.call(track.children);
+        const cloneIndex = allSpans.indexOf(firstClone);
+        const originalNodes = cloneIndex > 0 ? allSpans.slice(0, cloneIndex) : [];
+
+        let loopWidth = 0;
+        let offset = 0;
+        let isPaused = false;
+        let lastTs = 0;
+        const LOOP_SECONDS = 28;
+
+        function ensureWideCoverage() {
+          if (loopWidth <= 0 || originalNodes.length === 0) return;
+          const minNeeded = ribbon.clientWidth + loopWidth * 2;
+          let guard = 0;
+          while (track.scrollWidth < minNeeded && guard < 4) {
+            originalNodes.forEach((node) => {
+              const dup = node.cloneNode(true);
+              dup.removeAttribute('data-marquee-original');
+              dup.removeAttribute('data-marquee-clone');
+              dup.setAttribute('aria-hidden', 'true');
+              track.appendChild(dup);
+            });
+            guard += 1;
+          }
+        }
+
+        function measure() {
+          const dist = firstClone.offsetLeft - firstOriginal.offsetLeft;
+          if (dist > 0) {
+            loopWidth = dist;
+            ensureWideCoverage();
+            if (offset >= loopWidth) {
+              offset = offset % loopWidth;
+            }
+          }
+        }
+
+        function step(ts) {
+          if (loopWidth <= 0) {
+            measure();
+          }
+          if (!lastTs) lastTs = ts;
+          const dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
+          lastTs = ts;
+
+          if (!isPaused && loopWidth > 0) {
+            const speed = loopWidth / LOOP_SECONDS;
+            offset = (offset + speed * dt) % loopWidth;
+            const tx = 'translate3d(' + (-offset).toFixed(3) + 'px, 0, 0)';
+            track.style.webkitTransform = tx;
+            track.style.transform = tx;
+          }
+          requestAnimationFrame(step);
+        }
+
+        // Pause ONLY on real mouse hover, never get stuck on touch taps
+        ribbon.addEventListener('pointerenter', (e) => {
+          if (e.pointerType === 'mouse') isPaused = true;
+        });
+        ribbon.addEventListener('pointerleave', (e) => {
+          if (e.pointerType === 'mouse') isPaused = false;
+        });
+        ribbon.addEventListener('pointercancel', () => {
+          isPaused = false;
+        });
+
+        window.addEventListener('load', measure, { passive: true });
+        window.addEventListener('resize', measure, { passive: true });
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(measure).catch(() => {});
+        }
+
+        measure();
+        requestAnimationFrame(step);
+      }
+
+      // ==================== HERO PARALLAX (MOUSE POINTER ONLY, NO REDUCED-MOTION BLOCK) ====================
+      function initHeroParallax() {
+        const heroBox = document.getElementById('hero-centerpiece');
+        const loupe = document.getElementById('hero-loupe-parallax');
+        const sats = document.getElementById('hero-satellites-parallax');
+        if (!heroBox || !loupe || !sats) return;
+
+        function setTransform(el, x, y) {
+          const val = 'translate3d(' + x + 'px, ' + y + 'px, 0)';
+          el.style.webkitTransform = val;
+          el.style.transform = val;
+        }
+
+        heroBox.addEventListener('pointermove', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          const rect = heroBox.getBoundingClientRect();
+          if (rect.width <= 0 || rect.height <= 0) return;
+          const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+          setTransform(loupe, (nx * 4).toFixed(2), (ny * 4).toFixed(2));
+          setTransform(sats, (-nx * 6).toFixed(2), (-ny * 6).toFixed(2));
+        });
+
+        function resetParallax() {
+          setTransform(loupe, '0', '0');
+          setTransform(sats, '0', '0');
+        }
+
+        heroBox.addEventListener('pointerleave', resetParallax);
+        heroBox.addEventListener('pointercancel', resetParallax);
+      }
+
+      // ==================== READING PROGRESS BAR (PASSIVE SCROLL) ====================
+      function initProgressBar() {
+        const progressBar = document.getElementById('progress-bar');
+        if (!progressBar) return;
+
+        function updateProgress() {
+          const st = window.pageYOffset || document.documentElement.scrollTop || 0;
+          const dh = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = dh > 0 ? Math.min(100, Math.max(0, (st / dh) * 100)) : 0;
+          progressBar.style.width = pct.toFixed(2) + '%';
+        }
+
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress, { passive: true });
+        updateProgress();
+      }
+
+      // ==================== AUTO HEIGHT OBSERVER FOR CMS IFRAME ====================
+      function initIframeObserver() {
+        const root = document.getElementById('page-root') || document.body;
+        if (typeof ResizeObserver === 'function' && root) {
+          const ro = new ResizeObserver(() => {
+            scheduleIframeResize();
+          });
+          ro.observe(root);
+        }
+        window.addEventListener('load', scheduleIframeResize, { passive: true });
+        window.addEventListener('resize', scheduleIframeResize, { passive: true });
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(scheduleIframeResize).catch(() => {});
+        }
+        scheduleIframeResize();
+      }
+
+      // ==================== BOOTSTRAP ====================
+      function boot() {
+        initGroupPanels(1);
+        initGroupPanels(2);
+        initGroupPanels(3);
+        syncPanelResponsiveState();
+        if (typeof desktopMQ.addEventListener === 'function') {
+          desktopMQ.addEventListener('change', syncPanelResponsiveState);
+        } else if (typeof desktopMQ.addListener === 'function') {
+          desktopMQ.addListener(syncPanelResponsiveState);
+        }
+        initMarquee();
+        initHeroParallax();
+        initProgressBar();
+        initIframeObserver();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', boot);
+      } else {
+        boot();
+      }
+    })();
+  </script>
+
+</body>
+</html>

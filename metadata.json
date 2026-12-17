@@ -1,0 +1,6 @@
+{
+  "name": "MỘT NĂM TÌM KIẾM GOOGLE 2026 — XU HƯỚNG NỔI BẬT #VNYearinSearch",
+  "description": "Google công bố danh sách Year in Search 2026 (Một năm Tìm kiếm) với 9 chủ đề nổi bật, đồng thời lần đầu tiên giới thiệu danh sách những truy vấn được thực hiện nhiều nhất trong Chế độ AI của Google Tìm kiếm (AI Mode) với 5 chủ đề nổi bật.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
