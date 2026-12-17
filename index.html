@@ -32,9 +32,6 @@
             risoBlue: '#1D4ED8',
             risoRed: '#E11D48',
             risoYellow: '#FACC15',
-            risoOrange: '#C2410C',
-            risoGreen: '#047857',
-            risoAmber: '#B45309',
           }
         }
       }
@@ -42,6 +39,19 @@
   </script>
 
   <!-- iframe-resizer for CMS embeds -->
+  <script>
+    window.iFrameResizer = {
+      onReady: function () {
+        if (window.parentIFrame && typeof window.parentIFrame.size === 'function') {
+          try {
+            window.parentIFrame.size();
+          } catch (e) {
+            // Ignore cross-origin / detached iframe errors
+          }
+        }
+      }
+    };
+  </script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.9/iframeResizer.contentWindow.min.js"></script>
 
   <style>
@@ -51,12 +61,12 @@
       supported-color-schemes: light only;
     }
     html {
-      height: auto;
-      min-height: 0;
       -webkit-text-size-adjust: 100%;
       text-size-adjust: 100%;
     }
     html, body {
+      height: auto;
+      min-height: 0;
       background-color: #FFFDF9 !important;
       color: #111827 !important;
       font-family: 'Be Vietnam Pro', system-ui, sans-serif;
@@ -72,14 +82,14 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
-    /* Hard-lock core surface and text contrast against browser/CMS Dark Mode overrides */
+    /* Hard-lock core surface, border and text contrast against browser/CMS Dark Mode overrides */
     .bg-paper { background-color: #FFFDF9 !important; }
     .bg-white { background-color: #FFFFFF !important; }
     .bg-ink { background-color: #111827 !important; }
     .bg-risoBlue { background-color: #1D4ED8 !important; }
     .bg-risoRed { background-color: #E11D48 !important; }
     .bg-risoYellow { background-color: #FACC15 !important; }
-    .bg-risoGreen { background-color: #047857 !important; }
+    .border-ink { border-color: #111827 !important; }
     .text-ink { color: #111827 !important; }
     .text-white { color: #FFFFFF !important; }
     .text-slate-800 { color: #1E293B !important; }
@@ -87,6 +97,9 @@
     .text-amber-950 { color: #451A03 !important; }
     .text-risoRed { color: #E11D48 !important; }
     .text-risoYellow { color: #FACC15 !important; }
+    .text-rose-200 { color: #FECDD3 !important; }
+    .text-emerald-200 { color: #A7F3D0 !important; }
+    .text-sky-200 { color: #BAE6FD !important; }
     .panel-bg-amber { background-color: #FEF3C7 !important; color: #111827 !important; }
     .panel-bg-mint { background-color: #ECFDF5 !important; color: #111827 !important; }
     .panel-bg-cream { background-color: #FFFDF7 !important; color: #111827 !important; }
@@ -98,9 +111,6 @@
       -webkit-appearance: none;
       appearance: none;
       color: inherit;
-    }
-    button {
-      background-color: transparent;
     }
     a {
       overflow-wrap: anywhere;
@@ -116,15 +126,15 @@
     .ai-query-chip {
       min-width: 0;
     }
-    .keyword-card span,
-    .ai-query-chip span,
-    .split-panel p,
-    .split-panel h3,
-    .ai-board-card p,
-    .ai-board-card h3,
-    header p,
     header h1,
-    footer p {
+    header p,
+    section h2,
+    section h3,
+    section p,
+    footer p,
+    footer div,
+    .keyword-card span,
+    .ai-query-chip span {
       overflow-wrap: anywhere;
       word-break: break-word;
     }
@@ -154,6 +164,9 @@
       mix-blend-mode: soft-light;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
       background-size: 180px 180px;
+    }
+    header.riso-grain::after {
+      opacity: 0.10;
     }
     .riso-grain > * { position: relative; z-index: 3; }
 
@@ -205,10 +218,6 @@
       box-shadow: 6px 6px 0px #111827;
       transition: transform 0.2s ease, box-shadow 0.2s ease, flex-grow 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
     }
-    .riso-shadow-sm {
-      border: 2px solid #111827;
-      box-shadow: 4px 4px 0px #111827;
-    }
 
     /* ===== MARQUEE RIBBON (Safari/iOS RAF Seamless Loop + Mouse-only Pause) ===== */
     .marquee-ribbon {
@@ -221,11 +230,14 @@
       touch-action: pan-y;
     }
     .marquee-track {
+      position: relative;
       display: flex;
       flex-wrap: nowrap;
       align-items: center;
       width: max-content;
       white-space: nowrap;
+      overflow-wrap: normal;
+      word-break: normal;
       will-change: transform;
       -webkit-backface-visibility: hidden;
       backface-visibility: hidden;
@@ -235,7 +247,42 @@
       white-space: nowrap;
     }
 
-    /* ===== HERO CENTERPIECE ANIMATIONS (Safari SVG fill-box aligned) ===== */
+    /* ===== HERO EDITORIAL HEADLINE & CENTERPIECE ANIMATIONS ===== */
+    .hero-glass-badge {
+      background-color: rgba(255, 255, 255, 0.9) !important;
+      color: #0F172A !important;
+      border: 1.5px solid #1E293B !important;
+      box-shadow: 3px 3px 0px #1E293B;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .hero-headline {
+      color: #0F172A !important;
+    }
+    .hero-sapo {
+      border-left-color: #2563EB !important;
+    }
+    .hero-search-pill {
+      background-color: #2563EB !important;
+      color: #FFFFFF !important;
+      border: 2px solid #0F172A !important;
+      box-shadow: 4px 4px 0px #0F172A;
+    }
+    .hero-editorial-highlight {
+      display: inline;
+      padding: 0 0.14em;
+      color: #0F172A !important;
+      background-image: linear-gradient(transparent 54%, #FDE047 54%, #FDE047 93%, transparent 93%) !important;
+      border-radius: 0.18em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    #hero-centerpiece {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+
     @keyframes heroOrbitSpin {
       from { -webkit-transform: rotate(0deg); transform: rotate(0deg); }
       to { -webkit-transform: rotate(360deg); transform: rotate(360deg); }
@@ -265,41 +312,55 @@
       transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-animation: heroOrbitSpin 28s linear infinite;
       animation: heroOrbitSpin 28s linear infinite;
     }
     .hero-loupe-float {
       transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-animation: heroLoupeFloat 4.2s ease-in-out infinite;
       animation: heroLoupeFloat 4.2s ease-in-out infinite;
     }
     .hero-sat {
       transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-animation: heroSatBob 3.8s ease-in-out infinite;
       animation: heroSatBob 3.8s ease-in-out infinite;
     }
-    .hero-sat-1 { animation-delay: 0s; }
-    .hero-sat-2 { animation-delay: -0.9s; }
-    .hero-sat-3 { animation-delay: -1.8s; }
-    .hero-sat-4 { animation-delay: -2.6s; }
-    .hero-sat-5 { animation-delay: -3.2s; }
+    .hero-sat-1 { -webkit-animation-delay: 0s; animation-delay: 0s; }
+    .hero-sat-2 { -webkit-animation-delay: -0.9s; animation-delay: -0.9s; }
+    .hero-sat-3 { -webkit-animation-delay: -1.8s; animation-delay: -1.8s; }
+    .hero-sat-4 { -webkit-animation-delay: -2.6s; animation-delay: -2.6s; }
+    .hero-sat-5 { -webkit-animation-delay: -3.2s; animation-delay: -3.2s; }
     .hero-ai-pulse {
       transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-animation: heroAiPulse 2.6s ease-in-out infinite;
       animation: heroAiPulse 2.6s ease-in-out infinite;
     }
     .hero-lens-glare {
       transform-box: fill-box;
       -webkit-transform-origin: center;
       transform-origin: center;
+      -webkit-animation: heroLensSweep 4.5s ease-in-out infinite;
       animation: heroLensSweep 4.5s ease-in-out infinite;
     }
     .hero-parallax-layer {
       transform-box: fill-box;
+      -webkit-transition: -webkit-transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
       will-change: transform;
+    }
+    @keyframes heroCursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .hero-type-cursor {
+      -webkit-animation: heroCursorBlink 1s step-end infinite;
+      animation: heroCursorBlink 1s step-end infinite;
     }
 
     /* ===== EXPANDING SPLIT PANELS (SECTIONS 1, 2, 3) ===== */
@@ -460,40 +521,52 @@
   <div id="progress-bar" aria-hidden="true" style="width: 0%;"></div>
 
   <div id="page-root" data-iframe-height>
-    <!-- ==================== HERO POSTER ==================== -->
-    <header class="riso-grain grad-hero border-b-[3px] border-ink pt-10 pb-10 px-4 sm:px-8">
+    <!-- ==================== HERO SECTION: GOOGLE EDITORIAL POP + SOFT RISOGRAPH ==================== -->
+    <header class="riso-grain grad-hero border-b-[3px] border-ink py-10 sm:py-14 px-4 sm:px-8">
       <div class="max-w-6xl mx-auto">
-        <!-- Top Bar -->
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-7">
-          <div class="inline-flex items-center gap-2.5 bg-paper px-4 py-2 rounded-full riso-shadow-sm max-w-full">
-            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"></path>
-              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"></path>
-              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"></path>
-              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"></path>
-            </svg>
-            <span class="text-sm font-black tracking-wide uppercase text-ink">#VNYearinSearch • 2026</span>
-          </div>
-        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-        <!-- Hero Grid (strictly aligned with max-w-6xl left edge) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- LEFT 7 COLUMNS: BADGE, EDITORIAL HEADLINE & SAPO -->
           <div class="lg:col-span-7 min-w-0">
-            <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-ink leading-[1.08] mb-5">
-              MỘT NĂM TÌM KIẾM<br>
-              <span class="inline-block bg-risoBlue text-white px-3 py-1 mt-1 -rotate-1 riso-shadow-sm">GOOGLE</span>
-              <span class="inline-block bg-risoYellow text-ink px-3 py-1 mt-1 rotate-1 riso-shadow-sm">2026</span>
+            <!-- Compact Editorial Brand Badge -->
+            <div class="mb-5">
+              <div class="hero-glass-badge inline-flex items-center gap-3 px-5 py-2 sm:px-6 sm:py-2.5 rounded-full max-w-full">
+                <svg class="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"></path>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"></path>
+                  <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"></path>
+                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"></path>
+                </svg>
+                <span class="text-base sm:text-lg font-black tracking-tight text-ink">Google 2026</span>
+              </div>
+            </div>
+
+            <!-- Refined 2-Line Editorial Headline -->
+            <h1 class="hero-headline flex flex-col items-start gap-2.5 sm:gap-3 text-[25px] sm:text-[40px] xl:text-[44px] font-black tracking-tight uppercase">
+              <span class="flex flex-wrap items-center gap-x-2.5 sm:gap-x-3 gap-y-2 leading-[1.2]">
+                <span>CHÚNG TA ĐÃ</span>
+                <span class="hero-search-pill inline-flex items-center gap-1.5 sm:gap-2 max-w-full rounded-2xl text-white px-3.5 sm:px-4 pt-2 pb-1.5 sm:pt-2.5 sm:pb-2 leading-[1.15]">
+                  <svg class="w-[0.76em] h-[0.76em] shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6.5" stroke="#FDE047" stroke-width="2.8"></circle>
+                    <path d="M15.5 15.5L20.5 20.5" stroke="#FDE047" stroke-width="2.8" stroke-linecap="round"></path>
+                  </svg>
+                  <span>TÌM KIẾM</span>
+                </span>
+              </span>
+              <span class="block leading-[1.28]">
+                <span>VÀ </span><span class="hero-editorial-highlight">QUAN TÂM <span class="whitespace-nowrap">ĐIỀU GÌ<span class="text-risoRed">?</span></span></span>
+              </span>
             </h1>
-            <p class="text-lg sm:text-xl font-extrabold text-risoRed uppercase tracking-wide mb-3">
-              XU HƯỚNG NỔI BẬT&nbsp;</p>
-            <p class="text-base sm:text-lg font-normal text-slate-800 max-w-xl leading-relaxed mb-3">
-              Google công bố danh sách Year in Search 2026 (Một năm Tìm kiếm) với 9 chủ đề nổi bật, đồng thời lần đầu tiên giới thiệu danh sách những truy vấn được thực hiện nhiều nhất trong Chế độ AI của Google Tìm kiếm (AI Mode) với 5 chủ đề nổi bật.
+
+            <!-- Editorial Sapo with Left Accent Rule -->
+            <p class="hero-sapo mt-6 pl-4 border-l-[3px] text-base sm:text-[17px] leading-relaxed text-slate-700 font-normal max-w-xl">
+              Từ World Cup, giá vàng, Nghị định 168 đến làn sóng concert Việt, 10 điểm đến du lịch nội địa và cả những phong tục ngày Tết… Mời xem infographic dưới đây để nhìn lại những chủ đề xu hướng. <strong class="font-bold text-ink">Từ khóa nào bạn đã tìm kiếm trong năm 2026?</strong>
             </p>
           </div>
 
-          <!-- Hero Centerpiece SVG (Google Pop + Bright Risograph) -->
+          <!-- RIGHT 5 COLUMNS: HERO CENTERPIECE SVG (GOOGLE POP + BRIGHT RISOGRAPH) -->
           <div class="lg:col-span-5 flex justify-center min-w-0">
-            <div id="hero-centerpiece" class="relative w-full max-w-[300px] sm:max-w-[350px] aspect-square">
+            <div id="hero-centerpiece" class="relative w-full max-w-[325px] sm:max-w-[395px] lg:max-w-[430px] aspect-square">
               <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 360" class="w-full h-full overflow-visible block" fill="none" aria-hidden="true">
                 <defs>
                   <!-- Bright Sun Disc Gradient -->
@@ -537,6 +610,11 @@
                   <!-- Lens Clip Path -->
                   <clipPath id="hero-lens-clip">
                     <circle cx="166" cy="166" r="64"/>
+                  </clipPath>
+
+                  <!-- Search Pill Text Viewport Clip Path -->
+                  <clipPath id="hero-pill-text-clip">
+                    <rect x="134" y="150" width="96" height="26"/>
                   </clipPath>
                 </defs>
 
@@ -585,17 +663,6 @@
                       <path d="M104 210 C122 204, 134 186, 152 190 C170 194, 184 166, 200 144 C209 131, 217 124, 226 118" stroke="url(#hero-wave-grad)" stroke-width="5.5" stroke-linecap="round"/>
                       <circle cx="218" cy="124" r="5" fill="#10B981" stroke="#1E293B" stroke-width="2.2"/>
 
-                      <!-- Mini Google Pill Search Bar -->
-                      <rect x="114" y="142" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
-                      <!-- 4 Google Dots -->
-                      <circle cx="127" cy="156" r="3" fill="#3B82F6"/>
-                      <circle cx="135" cy="156" r="3" fill="#F43F5E"/>
-                      <circle cx="143" cy="156" r="3" fill="#FACC15"/>
-                      <circle cx="151" cy="156" r="3" fill="#10B981"/>
-                      <!-- Blinking Mini AI Star + 2026 -->
-                      <path class="hero-ai-pulse" d="M167 148 L169 154 L175 156 L169 158 L167 164 L165 158 L159 156 L165 154 Z" fill="#1D4ED8"/>
-                      <text x="179" y="160.5" fill="#1E293B" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="12">2026</text>
-
                       <!-- Sweeping Lens Glare Streaks -->
                       <g class="hero-lens-glare">
                         <rect x="130" y="75" width="18" height="190" transform="rotate(28 166 166)" fill="#FFFFFF" fill-opacity="0.7"/>
@@ -608,6 +675,23 @@
                     <circle cx="166" cy="166" r="72.5" stroke="#1E293B" stroke-width="3.5"/>
                     <circle cx="166" cy="166" r="63.5" stroke="#1E293B" stroke-width="3"/>
                     <path d="M119 132 A 58 58 0 0 1 174 109" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-opacity="0.85"/>
+
+                    <!-- Simulated Google Search Bar with 4 Dots + Live Typewriter -->
+                    <g>
+                      <rect x="96" y="151" width="144" height="30" rx="15" fill="#1E293B" fill-opacity="0.18"/>
+                      <rect x="94" y="148" width="144" height="30" rx="15" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
+                      <!-- 4 Google Dots -->
+                      <circle cx="105" cy="163" r="2.5" fill="#3B82F6"/>
+                      <circle cx="111.5" cy="163" r="2.5" fill="#F43F5E"/>
+                      <circle cx="118" cy="163" r="2.5" fill="#FACC15"/>
+                      <circle cx="124.5" cy="163" r="2.5" fill="#10B981"/>
+                      <line x1="130.5" y1="156" x2="130.5" y2="170" stroke="#E2E8F0" stroke-width="1.2"/>
+                      <!-- Clipped Live Typewriter Text + Blinking Caret -->
+                      <g clip-path="url(#hero-pill-text-clip)">
+                        <text id="hero-typewriter-text" x="135" y="166.5" fill="#0F172A" font-family="Be Vietnam Pro, system-ui, sans-serif" font-weight="700" font-size="9.5">World Cup</text>
+                        <rect id="hero-typewriter-cursor" class="hero-type-cursor" x="186" y="156.5" width="1.6" height="13" rx="0.8" fill="#2563EB"/>
+                      </g>
+                    </g>
                   </g>
                 </g>
 
@@ -673,6 +757,7 @@
               </svg>
             </div>
           </div>
+
         </div>
       </div>
     </header>
@@ -2039,7 +2124,9 @@
         3: { containerId: 'split-panels-3', openId: 'concert' }
       };
 
-      const desktopMQ = window.matchMedia('(min-width: 1024px)');
+      const desktopMQ = typeof window.matchMedia === 'function'
+        ? window.matchMedia('(min-width: 1024px)')
+        : { matches: window.innerWidth >= 1024 };
 
       // ==================== IFRAME-RESIZER SYNC ====================
       let resizeRaf = 0;
@@ -2205,6 +2292,9 @@
         ribbon.addEventListener('pointercancel', () => {
           isPaused = false;
         });
+        window.addEventListener('blur', () => {
+          isPaused = false;
+        });
 
         window.addEventListener('load', measure, { passive: true });
         window.addEventListener('resize', measure, { passive: true });
@@ -2216,7 +2306,7 @@
         requestAnimationFrame(step);
       }
 
-      // ==================== HERO PARALLAX (MOUSE POINTER ONLY, NO REDUCED-MOTION BLOCK) ====================
+      // ==================== HERO PARALLAX (MOUSE POINTER ONLY) ====================
       function initHeroParallax() {
         const heroBox = document.getElementById('hero-centerpiece');
         const loupe = document.getElementById('hero-loupe-parallax');
@@ -2246,6 +2336,85 @@
 
         heroBox.addEventListener('pointerleave', resetParallax);
         heroBox.addEventListener('pointercancel', resetParallax);
+      }
+
+      // ==================== HERO SVG SEARCH BAR TYPEWRITER ====================
+      function initHeroTypewriter() {
+        const target = document.getElementById('hero-typewriter-text');
+        const cursor = document.getElementById('hero-typewriter-cursor');
+        if (!target) return;
+
+        const queries = [
+          'World Cup',
+          'Giá vàng thế giới',
+          'Concert Anh Trai...',
+          'Sapa',
+          'Lò vi sóng',
+          'Quán ăn gia đình ấm cúng'
+        ];
+
+        const BASE_X = 135;
+        const MAX_W = 92;
+
+        function syncTextAndCursor(str) {
+          target.textContent = str;
+          let len = 0;
+          try {
+            len = target.getComputedTextLength();
+          } catch (e) {
+            len = 0;
+          }
+          if (str.length > 0 && (!len || !Number.isFinite(len))) {
+            len = str.length * 5.2;
+          }
+          const shift = len > MAX_W ? (len - MAX_W) : 0;
+          const textX = BASE_X - shift;
+          target.setAttribute('x', textX.toFixed(1));
+          if (cursor) {
+            cursor.setAttribute('x', (textX + len + 1.5).toFixed(1));
+          }
+        }
+
+        function resyncCurrent() {
+          syncTextAndCursor(target.textContent || '');
+        }
+
+        let queryIdx = 0;
+        let charIdx = queries[0].length;
+        let isDeleting = true;
+
+        syncTextAndCursor(queries[0]);
+        window.addEventListener('load', resyncCurrent, { passive: true });
+        window.addEventListener('resize', resyncCurrent, { passive: true });
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(resyncCurrent).catch(() => {});
+        }
+
+        function tick() {
+          const current = queries[queryIdx];
+          if (!isDeleting) {
+            charIdx += 1;
+            syncTextAndCursor(current.slice(0, charIdx));
+            if (charIdx >= current.length) {
+              isDeleting = true;
+              setTimeout(tick, 1850);
+              return;
+            }
+            setTimeout(tick, 68);
+          } else {
+            charIdx -= 1;
+            syncTextAndCursor(current.slice(0, Math.max(0, charIdx)));
+            if (charIdx <= 0) {
+              isDeleting = false;
+              queryIdx = (queryIdx + 1) % queries.length;
+              setTimeout(tick, 320);
+              return;
+            }
+            setTimeout(tick, 34);
+          }
+        }
+
+        setTimeout(tick, 1600);
       }
 
       // ==================== READING PROGRESS BAR (PASSIVE SCROLL) ====================
@@ -2295,6 +2464,7 @@
         }
         initMarquee();
         initHeroParallax();
+        initHeroTypewriter();
         initProgressBar();
         initIframeObserver();
       }
